@@ -1,0 +1,1 @@
+{"id":"1a1580c32becc415128085a12f2dc3fe.84e28e814b821ed013329cc8dbc467e0","fullName":"targets/juice-shop/tests/e2e/account.spec.ts › Account journeys › a customer whose e-mail contains '+' can reset a forgotten password","name":"a customer whose e-mail contains '+' can reset a forgotten password","status":"passed","testResultsByEnv":{"default":"388f0da0ac5fae7c114099e61a1d2f41"}}

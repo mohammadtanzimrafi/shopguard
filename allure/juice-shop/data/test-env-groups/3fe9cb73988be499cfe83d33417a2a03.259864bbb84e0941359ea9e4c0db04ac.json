@@ -1,0 +1,1 @@
+{"id":"3fe9cb73988be499cfe83d33417a2a03.259864bbb84e0941359ea9e4c0db04ac","fullName":"targets/juice-shop/tests/api/checkout.spec.ts › Checkout API › an order can be paid from the wallet, which is then debited","name":"an order can be paid from the wallet, which is then debited","status":"passed","testResultsByEnv":{"default":"574829664bc4b2e16ad5856a16e11edf"}}

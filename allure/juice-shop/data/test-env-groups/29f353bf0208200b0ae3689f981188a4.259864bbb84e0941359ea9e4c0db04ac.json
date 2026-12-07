@@ -1,0 +1,1 @@
+{"id":"29f353bf0208200b0ae3689f981188a4.259864bbb84e0941359ea9e4c0db04ac","fullName":"targets/juice-shop/tests/api/basket.spec.ts › Basket API › quantity rules › a quantity above the stock is refused","name":"a quantity above the stock is refused","status":"passed","testResultsByEnv":{"default":"ea1e18fc83cf3d3dda835e5c58ea6368"}}

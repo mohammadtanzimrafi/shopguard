@@ -1,0 +1,1 @@
+{"id":"2e610016c0065ba911925c877a00ffc3.259864bbb84e0941359ea9e4c0db04ac","fullName":"targets/juice-shop/tests/api/auth.spec.ts › Authentication API › a password change without the current password is refused","name":"a password change without the current password is refused","status":"passed","testResultsByEnv":{"default":"d9f758fde7f1f87a5c951fc5c301f078"}}

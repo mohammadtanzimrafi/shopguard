@@ -1,0 +1,1 @@
+{"id":"92cd85698e342d3bc6d26e8a2d55ffe6.259864bbb84e0941359ea9e4c0db04ac","fullName":"suites/generic/headers/headers.spec.ts › OWASP Juice Shop: security headers › the page enforces HTTPS with HSTS","name":"the page enforces HTTPS with HSTS","status":"skipped","testResultsByEnv":{"default":"ae3f691e282306f0cc6dd349d6310c5f"}}

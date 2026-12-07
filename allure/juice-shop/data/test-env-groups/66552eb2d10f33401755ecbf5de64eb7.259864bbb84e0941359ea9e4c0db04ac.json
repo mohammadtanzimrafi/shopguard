@@ -1,0 +1,1 @@
+{"id":"66552eb2d10f33401755ecbf5de64eb7.259864bbb84e0941359ea9e4c0db04ac","fullName":"suites/generic/headers/headers.spec.ts › OWASP Juice Shop: security headers › the page sends a Content-Security-Policy","name":"the page sends a Content-Security-Policy","status":"passed","testResultsByEnv":{"default":"ddeec3f666bff2f32d18d2ddec0ee0cf"}}
