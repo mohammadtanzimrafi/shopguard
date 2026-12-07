@@ -18,6 +18,7 @@ version into its GitHub release, so keep each heading in the form `## [x.y.z] - 
 
 ### Changed
 
+- CI no longer needs an `SG_ADMIN_PASSWORD` secret: without one it uses the target's public demo admin password.
 - One accessibility report schema in the core, written by the generic suite and read by `collect-results`.
 - `freshCustomer()` and the ZAP scan sign in through the same `createRoleSession()` as the personas.
 - Evidence: request bodies are masked as form data only when they are form data, and temporary HAR files are always

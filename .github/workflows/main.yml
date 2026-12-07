@@ -44,7 +44,8 @@ jobs:
         shard: [1, 2, 3]
     env:
       SG_RUN_ID: ${{ needs.prepare.outputs.run-id }}
-      SG_ADMIN_PASSWORD: ${{ secrets.SG_ADMIN_PASSWORD }}
+      # The target's public demo admin password (see .env.example) unless the SG_ADMIN_PASSWORD secret overrides it.
+      SG_ADMIN_PASSWORD: ${{ secrets.SG_ADMIN_PASSWORD || 'admin123' }}
       SG_QASE_TOKEN: ${{ secrets.SG_QASE_TOKEN }}
       PLAYWRIGHT_BLOB_OUTPUT_NAME: report-${{ matrix.browser }}-${{ matrix.shard }}.zip
     steps:

@@ -52,16 +52,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      SG_ADMIN_PASSWORD: ${{ secrets.SG_ADMIN_PASSWORD }}
+      # The target's public demo admin password (see .env.example) unless the SG_ADMIN_PASSWORD secret overrides it.
+      SG_ADMIN_PASSWORD: ${{ secrets.SG_ADMIN_PASSWORD || 'admin123' }}
       SG_REPORTERS: github,html,summary
     steps:
-      - name: Check required secrets
-        run: |
-          if [ -z "$SG_ADMIN_PASSWORD" ]; then
-            echo "::error title=Missing secret::SG_ADMIN_PASSWORD is not available to this run. Add it under Settings > Secrets and variables > Actions (value: the target's seeded admin password, see .env.example). Pull requests from forks get no secrets; a maintainer re-runs them from a branch."
-            exit 1
-          fi
-
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false

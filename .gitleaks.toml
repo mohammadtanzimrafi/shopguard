@@ -1,4 +1,4 @@
-# gitleaks configuration: the default rule set, plus an allow-list for the two documented test values the
+# gitleaks configuration: the default rule set, plus an allow-list for the three documented test values the
 # repository deliberately contains. Each entry matches one exact value; nothing else is exempt.
 title = "ShopGuard"
 
@@ -9,6 +9,11 @@ useDefault = true
 description = "Juice Shop's publicly documented training admin password, used as the example in .env.example and docs"
 regexTarget = "match"
 regexes = ['''admin123''']
+
+[[allowlists]]
+description = "PrestaShop Docker image's default admin password, the CI fallback for the PrestaShop target"
+regexTarget = "match"
+regexes = ['''prestashop_demo''']
 
 [[allowlists]]
 description = "Published Visa test card number used by the data factories (never a real card)"

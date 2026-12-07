@@ -102,7 +102,8 @@ phases (P0 to P7).
 - Node.js 24 (`.nvmrc`), npm workspaces, Playwright Test 1.65.2 with its bundled browsers.
 - Docker for the apps, k6, ZAP and the CI runner image; each stack on its own network (`sg-net`) with the app reachable
   as `sut`; host ports bound to 127.0.0.1.
-- Secrets: `.env` locally (git-ignored), GitHub Actions secrets in CI. Only `SG_ADMIN_PASSWORD` is required.
+- Secrets: `.env` locally (git-ignored), GitHub Actions secrets in CI. None is required: without
+  `SG_ADMIN_PASSWORD` CI uses the target's public demo admin password.
 
 ## 11. Schedule
 

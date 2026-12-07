@@ -32,7 +32,8 @@ jobs:
       contents: write
       pull-requests: write
     env:
-      SG_ADMIN_PASSWORD: ${{ secrets.SG_ADMIN_PASSWORD }}
+      # The target's public demo admin password (see .env.example) unless the SG_ADMIN_PASSWORD secret overrides it.
+      SG_ADMIN_PASSWORD: ${{ secrets.SG_ADMIN_PASSWORD || (inputs.target == 'prestashop' && 'prestashop_demo' || 'admin123') }}
       SG_REPORTERS: github
       BASELINES: suites/generic/visual/baselines/${{ inputs.target }}
     steps:

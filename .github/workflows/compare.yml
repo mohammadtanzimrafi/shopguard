@@ -104,7 +104,8 @@ jobs:
       # Overriding tag and digest starts that release; the expected app version follows the tag.
       SG_SUT_TAG: ${{ matrix.side == 'pinned' && needs.plan.outputs.pinned-tag || needs.plan.outputs.candidate-tag }}
       SG_SUT_DIGEST: ${{ matrix.side == 'pinned' && needs.plan.outputs.pinned-digest || needs.plan.outputs.candidate-digest }}
-      SG_ADMIN_PASSWORD: ${{ secrets.SG_ADMIN_PASSWORD }}
+      # The target's public demo admin password (see .env.example) unless the SG_ADMIN_PASSWORD secret overrides it.
+      SG_ADMIN_PASSWORD: ${{ secrets.SG_ADMIN_PASSWORD || (needs.plan.outputs.target == 'prestashop' && 'prestashop_demo' || 'admin123') }}
       SG_REPORTERS: summary
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
