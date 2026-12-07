@@ -1,0 +1,176 @@
+# Main (under 12 minutes): the functional suite on three desktop engines in three shards each, every shard
+# against its own fresh stack. One job merges the blob reports, collects run-summary.json and checks the
+# thresholds; publishing (Allure with history, dashboard) runs even when tests or thresholds fail.
+name: Main
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Queue rather than cancel: every main commit leaves one entry in the published history.
+concurrency:
+  group: main
+  cancel-in-progress: false
+
+env:
+  SG_TARGET: juice-shop
+  SG_PROFILE: ci
+
+jobs:
+  prepare:
+    name: Prepare run
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    outputs:
+      run-id: ${{ steps.run.outputs.id }}
+    steps:
+      # One run id for every shard, in the core format (yyyymmdd-hhmmss-profile-run).
+      - id: run
+        run: echo "id=$(date -u +%Y%m%d-%H%M%S)-$SG_PROFILE-$GITHUB_RUN_NUMBER" >> "$GITHUB_OUTPUT"
+
+  functional:
+    name: ${{ matrix.browser }} ${{ matrix.shard }}/3
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, firefox, webkit]
+        shard: [1, 2, 3]
+    env:
+      SG_RUN_ID: ${{ needs.prepare.outputs.run-id }}
+      SG_ADMIN_PASSWORD: ${{ secrets.SG_ADMIN_PASSWORD }}
+      SG_QASE_TOKEN: ${{ secrets.SG_QASE_TOKEN }}
+      PLAYWRIGHT_BLOB_OUTPUT_NAME: report-${{ matrix.browser }}-${{ matrix.shard }}.zip
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: ./.github/actions/setup
+        with:
+          browsers: ${{ matrix.browser }}
+
+      - run: npm run env:up
+
+      # The API project is engine-independent, so only the Chromium shards run it.
+      - name: Functional suite
+        env:
+          BROWSER: ${{ matrix.browser }}
+          SHARD: ${{ matrix.shard }}
+        run: |
+          projects=(--project="$BROWSER")
+          if [ "$BROWSER" = chromium ]; then projects+=(--project=api); fi
+          npx playwright test "${projects[@]}" --shard="$SHARD/3"
+
+      - name: Upload blob report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: blob-${{ matrix.browser }}-${{ matrix.shard }}
+          path: blob-report/
+          retention-days: 3
+
+      - name: Upload Allure results
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: allure-${{ matrix.browser }}-${{ matrix.shard }}
+          path: allure-results/
+          retention-days: 3
+
+      - name: Stop the stack
+        if: always()
+        run: npm run env:down
+
+  report:
+    name: Merge reports and check thresholds
+    needs: [prepare, functional]
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      breached: ${{ steps.gate.outcome == 'failure' }}
+    env:
+      SG_RUN_ID: ${{ needs.prepare.outputs.run-id }}
+      SG_PAGES_URL: ${{ vars.SG_PAGES_URL || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: ./.github/actions/setup
+        with:
+          browsers: ''
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: blob-*
+          path: all-blob-reports
+          merge-multiple: true
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: allure-*
+          path: allure-results
+          merge-multiple: true
+
+      - name: Merge shard reports
+        run: npx playwright merge-reports --config playwright.merge.config.ts all-blob-reports
+
+      - name: Collect run summary
+        run: npm run collect
+
+      - name: Check thresholds
+        id: gate
+        continue-on-error: true
+        run: npm run thresholds
+
+      - name: Flaky tests
+        run: npm run flaky
+
+      - name: Upload results
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: results-${{ env.SG_TARGET }}
+          path: |
+            reports/
+            allure-results/
+            playwright-report/
+          retention-days: 14
+
+      - name: Chat alert
+        if: steps.gate.outcome == 'failure'
+        env:
+          SG_CHAT_WEBHOOK: ${{ secrets.SG_CHAT_WEBHOOK }}
+        run: npm run notify
+
+  publish:
+    name: Publish
+    needs: report
+    if: ${{ !cancelled() && needs.report.result != 'skipped' }}
+    permissions:
+      contents: write
+    uses: ./.github/workflows/publish.yml
+    with:
+      target: juice-shop
+      artifact: results-juice-shop
+
+  verdict:
+    name: Quality gate
+    needs: [report, publish]
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Fail on threshold breach
+        if: needs.report.outputs.breached == 'true' || needs.report.result != 'success'
+        run: |
+          echo "::error::Thresholds breached or the report job failed; see the Quality gate summary of the report job."
+          exit 1
+      - run: echo "All thresholds met."

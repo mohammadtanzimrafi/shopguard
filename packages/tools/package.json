@@ -1,0 +1,17 @@
+{
+  "name": "@shopguard/tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ShopGuard command-line tools: results collector, thresholds, RTM generator, heavy-tool runners, target scaffolder.",
+  "license": "MIT",
+  "exports": {
+    "./cli": "./src/lib/cli.ts",
+    "./thresholds": "./src/lib/thresholds.ts",
+    "./package.json": "./package.json"
+  },
+  "dependencies": {
+    "@playwright/test": "1.65.2",
+    "@shopguard/core": "*",
+    "zod": "^4.6.7"
+  }
+}

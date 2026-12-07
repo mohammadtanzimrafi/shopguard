@@ -1,0 +1,29 @@
+# ShopGuard ZAP rules: alerts that have been reviewed for the targets ShopGuard tests.
+# Format (zap-baseline.py / zap-api-scan.py -c, tab-separated): pluginId	IGNORE|INFO|WARN|FAIL	(alert name)	reason
+#
+# - npm run collect counts a high or medium alert as triaged only when its pluginId is listed here.
+# - List an alert only after review, with the bug report or issue that tracks it. Never add a line to silence
+#   a new finding: an unlisted high or medium alert is "untriaged" and breaks the nightly security threshold.
+# - IGNORE: informational noise. INFO / WARN: reviewed, reported, non-blocking. FAIL: must never appear.
+# - The file applies to every target; a reason names the target when the finding is target-specific.
+#
+# Known defects (tracked in docs/bugs)
+10038	WARN	(Content Security Policy (CSP) Header Not Set)	Juice Shop: known defect JS-014, docs/bugs/JS-014-missing-csp.md
+10098	WARN	(Cross-Domain Misconfiguration)	Juice Shop: known defect JS-015 (Access-Control-Allow-Origin: *), docs/bugs/JS-015-wildcard-cors.md
+# Juice Shop known defect JS-016 (no Referrer-Policy header, docs/bugs/JS-016-missing-referrer-policy.md) raises
+# no alert in these scans: ZAP's only Referrer-Policy check (200005-16) belongs to the PTK browser tool, not to
+# the passive or active scanners. The generic headers suite asserts the header instead.
+#
+# Reviewed low-risk findings
+10063	INFO	(Permissions Policy Header Not Set)	Juice Shop sends the deprecated Feature-Policy header instead; covered by the generic headers suite
+90004	INFO	(Insufficient Site Isolation Against Spectre Vulnerability)	No cross-origin isolation headers; no secrets are rendered cross-origin in the shop pages
+10110	INFO	(Dangerous JS Functions)	Matches inside minified framework bundles (Angular), not application code paths
+#
+# Informational noise
+10096	IGNORE	(Timestamp Disclosure - Unix)	Numeric ids and build hashes in bundles match the pattern
+10027	IGNORE	(Information Disclosure - Suspicious Comments)	Comments inside third-party minified bundles
+10109	IGNORE	(Modern Web Application)	Informational: tells ZAP to use the Ajax spider
+10015	IGNORE	(Re-examine Cache-control Directives)	Informational for static assets
+10049	IGNORE	(Storable and Cacheable Content)	Informational for static assets
+10111	IGNORE	(Authentication Request Identified)	Informational: login request detected
+10112	IGNORE	(Session Management Response Identified)	Informational: session token detected

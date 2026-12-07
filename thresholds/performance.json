@@ -1,0 +1,5 @@
+{
+  "searchP95Ms": 800,
+  "maxErrorRate": 0.01,
+  "lcpMs": 2500
+}

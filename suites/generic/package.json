@@ -1,0 +1,11 @@
+{
+  "name": "@shopguard/suites-generic",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Generic suites (smoke, links, headers, accessibility, visual) that run against any target pack.",
+  "license": "MIT",
+  "dependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@shopguard/core": "*"
+  }
+}

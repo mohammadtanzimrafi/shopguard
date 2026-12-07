@@ -1,0 +1,13 @@
+{
+  "name": "@shopguard/target-prestashop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ShopGuard target pack for PrestaShop.",
+  "license": "MIT",
+  "main": "target.ts",
+  "types": "target.ts",
+  "dependencies": {
+    "@playwright/test": "1.65.2",
+    "@shopguard/core": "*"
+  }
+}

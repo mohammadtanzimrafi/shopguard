@@ -1,0 +1,6 @@
+{
+  "image": "bkimminich/juice-shop",
+  "tag": "v20.2.0",
+  "digest": "sha256:8739101ade29358abb5469ee66ae78e582c97ed0a5543a4ad102e5fa5193526b",
+  "healthPath": "/rest/admin/application-version"
+}

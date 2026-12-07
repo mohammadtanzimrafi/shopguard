@@ -1,0 +1,7 @@
+{
+  "$comment": "Placeholder pin: replace image, tag and digest with the release under test. Add \"version\" only if the tag does not name the version the app reports (v1.2.3 and 1.2.3 both mean 1.2.3). `docker buildx imagetools inspect <image>:<tag>` prints the digest. healthPath must answer 200 once the app is ready.",
+  "image": "replace-me/__TARGET_ID__",
+  "tag": "0.0.0",
+  "digest": "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+  "healthPath": "/"
+}

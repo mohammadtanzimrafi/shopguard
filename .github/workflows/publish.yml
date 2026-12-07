@@ -1,0 +1,95 @@
+# Publishes one run to GitHub Pages (called by main.yml and nightly.yml).
+#
+# The gh-pages branch is both the store and the site (ADR-010): history/<target>/<runId>.json feeds the
+# dashboard, allure-history/<target>/history.jsonl feeds Allure 3, and Pages serves the branch as-is
+# (Settings > Pages > Deploy from a branch: gh-pages, /). A branch push needs only `contents: write` in this
+# job; actions/deploy-pages would still need the branch for history and would add a second publishing path.
+name: Publish
+
+on:
+  workflow_call:
+    inputs:
+      target:
+        description: Target pack id
+        required: true
+        type: string
+      artifact:
+        description: Artifact holding reports/run-summary.json and allure-results/
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  pages:
+    name: Allure and dashboard
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    # Main and nightly publish one at a time, so pushes to gh-pages never race.
+    concurrency:
+      group: gh-pages
+      cancel-in-progress: false
+    env:
+      TARGET: ${{ inputs.target }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: ./.github/actions/setup
+        with:
+          browsers: ''
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: ${{ inputs.artifact }}
+
+      - name: Check out gh-pages into site/
+        run: |
+          if git fetch --depth=1 origin gh-pages:refs/remotes/origin/gh-pages; then
+            git worktree add -B gh-pages site origin/gh-pages
+          else
+            git worktree add --orphan -b gh-pages site
+          fi
+
+      - name: Add the run to the history
+        run: |
+          run_id="$(node -p "require('./reports/run-summary.json').runId")"
+          mkdir -p "site/history/$TARGET"
+          cp reports/run-summary.json "site/history/$TARGET/$run_id.json"
+
+      - name: Generate the Allure report with history
+        run: |
+          mkdir -p allure-history "site/allure-history/$TARGET"
+          if [ -f "site/allure-history/$TARGET/history.jsonl" ]; then
+            cp "site/allure-history/$TARGET/history.jsonl" allure-history/history.jsonl
+          fi
+          npx allure generate allure-results --output "site/allure/$TARGET" --clean --history-limit 60
+          if [ -f allure-history/history.jsonl ]; then
+            cp allure-history/history.jsonl "site/allure-history/$TARGET/history.jsonl"
+          fi
+
+      - name: Build the dashboard
+        run: npm run dashboard:build -- --history site/history --out site
+
+      - name: Push to gh-pages
+        working-directory: site
+        run: |
+          touch .nojekyll
+          git add --all
+          if git diff --cached --quiet; then
+            echo "Nothing new to publish."
+            exit 0
+          fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit --quiet -m "publish: $TARGET ${GITHUB_WORKFLOW} run ${GITHUB_RUN_NUMBER} (${GITHUB_SHA::7})"
+          git push origin gh-pages
+
+      - name: Links
+        env:
+          PAGES_URL: ${{ vars.SG_PAGES_URL || format('https://{0}.github.io/{1}', github.repository_owner, github.event.repository.name) }}
+        run: |
+          {
+            echo "### Published"
+            echo "- Dashboard: $PAGES_URL/"
+            echo "- Allure: $PAGES_URL/allure/$TARGET/"
+          } >> "$GITHUB_STEP_SUMMARY"

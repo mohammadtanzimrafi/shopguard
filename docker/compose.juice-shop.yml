@@ -1,0 +1,30 @@
+# OWASP Juice Shop stack. Start it with `npm run env:up -- --target juice-shop`, which sets SG_SUT_IMAGE
+# to image:tag@digest from targets/juice-shop/sut.json, so the app version is pinned in exactly one file.
+# Juice Shop is deliberately insecure: the port binds to 127.0.0.1 only and is never exposed to the LAN.
+name: shopguard-juice-shop
+
+services:
+  sut:
+    image: ${SG_SUT_IMAGE:?set by npm run env:up}
+    ports:
+      - '127.0.0.1:3000:3000'
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    healthcheck:
+      # Distroless image: no shell or curl, so the bundled Node runtime probes the health path.
+      test:
+        - CMD
+        - /nodejs/bin/node
+        - -e
+        - "fetch('http://127.0.0.1:3000/rest/admin/application-version').then((r) => process.exit(r.ok ? 0 : 1), () => process.exit(1))"
+      interval: 5s
+      timeout: 3s
+      retries: 30
+      start_period: 20s
+
+networks:
+  default:
+    # k6 and ZAP join this network and reach the app as http://sut:3000 (an allow-listed host).
+    name: sg-net

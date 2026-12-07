@@ -1,0 +1,73 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended", "helpers:pinGitHubActionDigests", ":semanticCommitTypeAll(chore)"],
+  "timezone": "UTC",
+  "schedule": ["before 6am on monday"],
+  "labels": ["dependencies"],
+  "rangeStrategy": "bump",
+  "packageRules": [
+    {
+      "description": "Playwright: npm package and Docker image move together so browsers match the test runner",
+      "groupName": "Playwright",
+      "matchPackageNames": ["@playwright/test", "playwright", "mcr.microsoft.com/playwright"]
+    },
+    {
+      "groupName": "ESLint",
+      "matchPackageNames": [
+        "eslint",
+        "@eslint/**",
+        "typescript-eslint",
+        "eslint-config-*",
+        "eslint-plugin-*",
+        "globals"
+      ]
+    },
+    {
+      "groupName": "Allure",
+      "matchPackageNames": ["allure", "allure-*"]
+    },
+    {
+      "description": "typescript-eslint does not support TypeScript 7 yet",
+      "matchPackageNames": ["typescript"],
+      "allowedVersions": "<7"
+    },
+    {
+      "description": "Target apps change only through reviewed upgrade PRs that run the full suite (ADR-005). sut.json names no version when the tag does, so tag and digest are all an upgrade changes; compare.yml diffs the pinned and candidate versions.",
+      "matchFileNames": ["targets/*/sut.json"],
+      "labels": ["dependencies", "app-upgrade"],
+      "commitMessageTopic": "target app {{depName}}",
+      "automerge": false
+    },
+    {
+      "description": "Only patch updates of dev dependencies merge themselves, after the PR gate is green",
+      "matchDepTypes": ["devDependencies"],
+      "matchUpdateTypes": ["patch"],
+      "automerge": true
+    }
+  ],
+  "customManagers": [
+    {
+      "customType": "regex",
+      "description": "Target app images pinned by tag and digest in targets/*/sut.json",
+      "managerFilePatterns": ["/(^|/)targets/[^/]+/sut\\.json$/"],
+      "matchStrings": [
+        "\"image\":\\s*\"(?<depName>[^\"]+)\",\\s*\"tag\":\\s*\"(?<currentValue>[^\"]+)\",[\\s\\S]*?\"digest\":\\s*\"(?<currentDigest>sha256:[a-f0-9]{64})\""
+      ],
+      "datasourceTemplate": "docker"
+    },
+    {
+      "customType": "regex",
+      "description": "Tool images in docker/images.json (image:tag@digest)",
+      "managerFilePatterns": ["/(^|/)docker/images\\.json$/"],
+      "matchStrings": ["\"(?<depName>[a-z0-9.\\-/]+):(?<currentValue>[^\"@]+)@(?<currentDigest>sha256:[a-f0-9]{64})\""],
+      "datasourceTemplate": "docker"
+    },
+    {
+      "customType": "regex",
+      "description": "Lighthouse CI version pinned in the runner script",
+      "managerFilePatterns": ["/(^|/)packages/tools/src/run-lighthouse\\.ts$/"],
+      "matchStrings": ["'(?<depName>@lhci/cli)@(?<currentValue>\\d+\\.\\d+\\.\\d+)'"],
+      "datasourceTemplate": "npm"
+    }
+  ]
+}

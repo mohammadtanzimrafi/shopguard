@@ -1,0 +1,11 @@
+{
+  "name": "@shopguard/dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static quality dashboard built from run-summary.json history.",
+  "license": "MIT",
+  "dependencies": {
+    "@shopguard/core": "*",
+    "@shopguard/tools": "*"
+  }
+}

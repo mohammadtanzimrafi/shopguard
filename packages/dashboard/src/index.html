@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="description"
+      content="Functional, accessibility, visual, performance and security results of every ShopGuard run."
+    />
+    <title>ShopGuard quality dashboard</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to results</a>
+    <header class="site-header">
+      <div class="site-header__title">
+        <h1>ShopGuard quality dashboard</h1>
+        <p class="muted">One page for every test type, per target and app version.</p>
+      </div>
+      <form class="filters" id="filters" aria-label="Results filter">
+        <label>
+          Target
+          <select id="target-select" name="target"></select>
+        </label>
+        <label>
+          App version
+          <select id="version-select" name="version"></select>
+        </label>
+      </form>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <p id="status" class="status" role="status">Loading results…</p>
+
+      <section id="latest" class="panel" aria-labelledby="latest-heading" hidden>
+        <h2 id="latest-heading">Latest run</h2>
+        <dl id="latest-meta" class="meta"></dl>
+        <ul id="latest-areas" class="badges" aria-label="Quality gate by area"></ul>
+        <p id="latest-links" class="links"></p>
+      </section>
+
+      <section id="trends" aria-labelledby="trends-heading" hidden>
+        <h2 id="trends-heading">Trends</h2>
+        <div id="trend-cards" class="cards"></div>
+      </section>
+
+      <section id="details" class="details-grid" aria-label="Details of the latest run" hidden>
+        <div class="panel">
+          <h2>Largest Contentful Paint per page</h2>
+          <div id="lcp-table"></div>
+        </div>
+        <div class="panel">
+          <h2>ZAP alerts by risk</h2>
+          <div id="zap-table"></div>
+        </div>
+        <div class="panel panel--wide">
+          <h2>Slowest tests</h2>
+          <div id="slowest-table"></div>
+        </div>
+        <div class="panel panel--wide">
+          <h2>Flaky tests</h2>
+          <div id="flaky-table"></div>
+        </div>
+      </section>
+
+      <section id="runs" class="panel" aria-labelledby="runs-heading" hidden>
+        <h2 id="runs-heading">Recent runs</h2>
+        <div class="table-scroll" id="runs-table"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Built from run-summary.json files kept on the gh-pages branch. <span id="generated"></span></p>
+    </footer>
+  </body>
+</html>

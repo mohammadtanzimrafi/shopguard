@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: OWASP Juice Shop itself
+    url: https://github.com/juice-shop/juice-shop/issues
+    about: Juice Shop's vulnerabilities are planted on purpose. Report problems with the app itself upstream.

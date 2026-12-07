@@ -1,0 +1,21 @@
+{
+  "name": "@shopguard/core",
+  "version": "1.0.0",
+  "private": true,
+  "description": "App-agnostic ShopGuard library: config, target contract, fixtures, API and UI bases, safety, reporting.",
+  "license": "MIT",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./reporter": "./src/reporting/summary-reporter.ts",
+    "./package.json": "./package.json"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.6.0",
+    "zod": "^4.6.7"
+  },
+  "peerDependencies": {
+    "@playwright/test": "^1.65.0"
+  }
+}

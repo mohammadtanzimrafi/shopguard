@@ -1,0 +1,13 @@
+{
+  "name": "@shopguard/target-__TARGET_ID__",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ShopGuard target pack for __TARGET_NAME__.",
+  "license": "MIT",
+  "main": "target.ts",
+  "types": "target.ts",
+  "dependencies": {
+    "@playwright/test": "1.65.2",
+    "@shopguard/core": "*"
+  }
+}
