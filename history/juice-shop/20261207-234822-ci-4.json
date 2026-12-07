@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "runId": "20261207-234822-ci-4",
+  "target": "juice-shop",
+  "targetVersion": "20.2.0",
+  "profile": "ci",
+  "commit": "969455b0526f13c3426febea82c06b03c6ae99e1",
+  "branch": "main",
+  "createdAt": "2026-12-07T23:54:19.482Z",
+  "functional": {
+    "total": 248,
+    "passed": 247,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 1,
+    "knownDefects": 37,
+    "retries": 0,
+    "durationSec": 287,
+    "flakyRate": 0,
+    "flakyTests": [],
+    "slowest": [
+      {
+        "title": "Account journeys › a customer logs in, sees their account and logs out",
+        "project": "webkit",
+        "durationMs": 22839
+      },
+      {
+        "title": "Checkout journeys › a customer checks out with new address, saved card, one-day delivery",
+        "project": "webkit",
+        "durationMs": 20838
+      },
+      {
+        "title": "Languages › the catalogue switches to English and keeps its prices",
+        "project": "webkit",
+        "durationMs": 19630
+      },
+      {
+        "title": "Account journeys › a visitor registers through the form and then logs in",
+        "project": "webkit",
+        "durationMs": 17437
+      },
+      {
+        "title": "OWASP Juice Shop: declared pages › search loads without console errors",
+        "project": "webkit",
+        "durationMs": 17287
+      },
+      {
+        "title": "OWASP Juice Shop: declared pages › home loads without console errors",
+        "project": "webkit",
+        "durationMs": 17275
+      },
+      {
+        "title": "Basket journeys › a guest basket is kept after logging in",
+        "project": "webkit",
+        "durationMs": 17143
+      },
+      {
+        "title": "Privacy in the browser › the basket page never shows another customer's basket",
+        "project": "webkit",
+        "durationMs": 16492
+      },
+      {
+        "title": "Registration form validation › accepts a complete form",
+        "project": "webkit",
+        "durationMs": 15483
+      },
+      {
+        "title": "Checkout journeys › a customer checks out with saved address, new card, fast delivery",
+        "project": "webkit",
+        "durationMs": 15264
+      }
+    ]
+  },
+  "links": {
+    "allure": "https://mohammadtanzimrafi.github.io/shopguard/allure/juice-shop/",
+    "run": "https://github.com/mohammadtanzimrafi/shopguard/actions/runs/47947166479",
+    "dashboard": "https://mohammadtanzimrafi.github.io/shopguard/"
+  }
+}

@@ -1,0 +1,1 @@
+[shopguard] worker 5 customer: sg+20261207-234822-ci-4-w5-1@shopguard.test
