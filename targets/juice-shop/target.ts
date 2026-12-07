@@ -35,7 +35,15 @@ export default defineTarget({
     { name: 'about', path: '/#/about', ready: 'mat-card', suites: ['a11y', 'perf'] },
     { name: 'contact', path: '/#/contact', ready: '#submitButton', suites: ['a11y', 'visual'] },
     { name: 'photo-wall', path: '/#/photo-wall', ready: 'mat-card' },
-    { name: 'basket', path: '/#/basket', persona: 'customer', ready: '#checkoutButton', suites: ['a11y', 'visual'] },
+    {
+      name: 'basket',
+      path: '/#/basket',
+      persona: 'customer',
+      ready: '#checkoutButton',
+      suites: ['a11y', 'visual'],
+      // The heading shows the signed-in e-mail, which is unique per run and worker.
+      masks: ['h1 > small'],
+    },
     {
       name: 'address-book',
       path: '/#/address/saved',
@@ -63,6 +71,8 @@ export default defineTarget({
       'app-challenge-solved-notification',
       'app-server-started-notification',
       '.mat-mdc-snack-bar-container',
+      // canvas-confetti draws on a full-window canvas appended to <body> when a challenge is solved.
+      'body > canvas',
     ],
   },
   perf: {

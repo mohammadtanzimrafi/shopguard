@@ -33,6 +33,8 @@ version into its GitHub release, so keep each heading in the form `## [x.y.z] - 
 
 ### Fixed
 
+- Visual snapshots hide transient overlays instead of masking them, so a challenge toast or its confetti cannot
+  shift the layout; the basket heading masks the per-run test e-mail.
 - The Juice Shop header page object works on phone-sized screens, where the account entries live in the side
   navigation; the account and language journeys now pass on Pixel 7 and iPhone 14.
 - Registration through the form waits until the shop has stored the account, so a slow shop no longer fails the

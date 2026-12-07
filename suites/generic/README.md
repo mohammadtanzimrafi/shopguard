@@ -54,7 +54,7 @@ rules still violating but accepted. The full axe result is attached to the test.
 Screenshots differ between operating systems (fonts, anti-aliasing), so baselines live in
 `visual/baselines/<target>/<project>/` and are produced only inside the Playwright Linux image by the snapshots
 workflow. Elsewhere the visual tests skip; `SG_VISUAL_ANY_OS=1` compares anyway (for local experiments only, never
-commit images made that way). Each page masks its declared `masks` plus the pack's `ui.transientSelectors`.
+commit images made that way). Each page masks its declared `masks` and hides the pack's `ui.transientSelectors`, so a toast cannot shift the layout.
 
 ## Waiting for a page
 
