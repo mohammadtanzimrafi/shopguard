@@ -43,9 +43,11 @@ same stack inside the job.
 
 - `.env` is git-ignored; `.env.example` holds only names and public demo values.
 - CI reads `SG_ADMIN_PASSWORD`, `SG_QASE_TOKEN` and `SG_CHAT_WEBHOOK` from GitHub secrets; steps that need an
-  optional secret switch off when it is empty.
-- gitleaks runs in the pre-commit hook (when installed) and in the PR gate. `.gitleaks.toml` exempts exactly two
-  public test values: Juice Shop's documented demo password and the published Visa test card number.
+  optional secret switch off when it is empty. Without an `SG_ADMIN_PASSWORD` secret, CI uses the target's public demo
+  admin password (Juice Shop `admin123`, PrestaShop `prestashop_demo`): both apps run only inside the job, never
+  exposed. Set the secret to override it, for example for a target whose admin password is not public.
+- gitleaks runs in the pre-commit hook (when installed) and in the PR gate. `.gitleaks.toml` exempts exactly three
+  public test values: the Juice Shop and PrestaShop demo admin passwords and the published Visa test card number.
 - HAR files are masked before they are attached: authorization headers, cookies and secret-looking fields become
   `***`.
 
