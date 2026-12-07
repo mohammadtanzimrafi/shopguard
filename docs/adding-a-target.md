@@ -69,7 +69,7 @@ validates every pack at load time and refuses one whose `contractVersion` major 
 | `auth`            | yes      | The AuthStrategy (step 4)                                                                                                                                                  |
 | `pages`           | yes      | `PageSpec[]`: drives every generic suite (below)                                                                                                                           |
 | `capabilities`    | yes      | Flags that switch suites on or off (below)                                                                                                                                 |
-| `ui`              | no       | `cookies` every persona starts with (dismiss banners), `transientSelectors` (toasts masked in snapshots and excluded from axe), `consoleErrorAllowList`, `testIdAttribute` |
+| `ui`              | no       | `cookies` every persona starts with (dismiss banners), `transientSelectors` (toasts hidden in snapshots and excluded from axe), `consoleErrorAllowList`, `testIdAttribute` |
 | `perf`            | no       | `lighthousePages` (page names) and the `search` endpoint the k6 search scenario calls                                                                                      |
 | `security`        | no       | `zapContext` (file in `security/zap/contexts/`) and `apiDefinition` (OpenAPI for the ZAP API scan)                                                                         |
 | `knownDefects`    | no       | Defects of the pinned version (step 6)                                                                                                                                     |

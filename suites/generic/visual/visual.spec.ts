@@ -2,7 +2,9 @@ import { currentTarget, expect, meta, pagesFor, requireCapability, test } from '
 import { openDeclaredPage, personaOf, settle } from '../support/pages';
 
 const target = currentTarget();
+// Transient overlays are removed, not masked: a toast that may or may not appear must not shift the layout.
 const transient = target.ui?.transientSelectors ?? [];
+const hideTransient = transient.map((selector) => `${selector} { display: none !important; }`).join('\n');
 // Fonts and anti-aliasing differ by OS, so baselines come only from the Playwright Linux image (R7).
 const comparable = process.platform === 'linux' || process.env.SG_VISUAL_ANY_OS === '1';
 
@@ -21,7 +23,8 @@ test.describe(`${target.name}: visual layout`, () => {
         await openDeclaredPage(page, spec);
         await settle(page);
 
-        const mask = [...(spec.masks ?? []), ...transient].map((selector) => page.locator(selector));
+        await page.addStyleTag({ content: hideTransient });
+        const mask = (spec.masks ?? []).map((selector) => page.locator(selector));
         await expect(page).toHaveScreenshot(`${spec.name}.png`, { fullPage: true, mask });
       },
     );

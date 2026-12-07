@@ -138,7 +138,7 @@ export interface TargetPack {
     cookies?: Record<string, string>;
     /** Console errors that are expected for this app. */
     consoleErrorAllowList?: RegExp[];
-    /** Transient overlays (toasts, notifications) masked in visual snapshots and excluded from a11y scans. */
+    /** Transient overlays (toasts, notifications) hidden in visual snapshots and excluded from a11y scans. */
     transientSelectors?: string[];
     testIdAttribute?: string;
   };

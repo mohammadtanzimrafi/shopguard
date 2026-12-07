@@ -71,4 +71,5 @@ the host allow-list refuses anything that is not local or listed in the config.
 - Registering through `POST /api/Users` alone gives an account without a security answer, which anyone can then
   set (JS-025). `UsersClient.register`, which `auth.ts` uses for every customer, always adds one; the JS-025 test
   creates its account with `users.create` on purpose.
-- Hacking-challenge toasts are training-app noise and are hidden through `ui.transientSelectors`.
+- Hacking-challenge toasts and their confetti are training-app noise and are hidden through `ui.transientSelectors`;
+  the basket heading shows the per-run test e-mail, so visual snapshots mask it.
