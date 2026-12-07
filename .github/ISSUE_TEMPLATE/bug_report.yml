@@ -1,0 +1,107 @@
+name: Defect report
+description: A defect in a target app found by ShopGuard, or a defect in ShopGuard itself.
+title: '[Bug]: '
+labels: [bug, triage]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        One defect per issue. Never paste real credentials, session tokens or unmasked HAR files: evidence from
+        test runs belongs to throwaway accounts, and ShopGuard masks Authorization headers and cookies.
+
+  - type: dropdown
+    id: subject
+    attributes:
+      label: Where is the defect?
+      options:
+        - Target app (behaviour of the shop under test)
+        - ShopGuard (framework, suites, tools, CI)
+    validations:
+      required: true
+
+  - type: input
+    id: target
+    attributes:
+      label: Target and version
+      description: Pack id and the app version from targets/<id>/sut.json.
+      placeholder: juice-shop 20.2.0
+    validations:
+      required: true
+
+  - type: input
+    id: story
+    attributes:
+      label: User story
+      description: The story the failing behaviour belongs to (docs/requirements.md).
+      placeholder: US-26
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: One or two sentences on what is wrong and who it affects.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Exact requests or UI steps from a fresh stack (`npm run env:reset`), with the test that shows it.
+      placeholder: |
+        1. Sign in as customer A …
+        2. GET /rest/basket/<B's basket id> …
+        Test: targets/juice-shop/tests/api/basket.spec.ts › "…"
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result
+    validations:
+      required: true
+
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      description: Technical impact, set by the reporter.
+      options:
+        - S1 Critical (data exposure, security bypass, checkout broken)
+        - S2 Major (a story fails, no workaround)
+        - S3 Minor (a story degrades, workaround exists)
+        - S4 Trivial (cosmetic)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      description: Business urgency, set during triage.
+      options:
+        - P1 Fix now
+        - P2 This release
+        - P3 Backlog
+        - Not triaged yet
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Run link, Allure or Playwright report link, trace, screenshot. Masked HAR files only.
+
+  - type: input
+    id: known-defect
+    attributes:
+      label: Known-defect id
+      description: When the test marks this with knownDefect(), the id in targets/<id>/known-defects.ts.
+      placeholder: JS-001

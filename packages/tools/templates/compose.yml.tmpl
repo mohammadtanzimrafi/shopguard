@@ -1,0 +1,18 @@
+# __TARGET_NAME__ stack. Start it with `npm run env:up -- --target __TARGET_ID__`, which sets SG_SUT_IMAGE
+# to image:tag@digest from targets/__TARGET_ID__/sut.json, so the app version is pinned in exactly one file.
+# The port binds to 127.0.0.1 only: apps under test are never exposed to the LAN.
+name: shopguard-__TARGET_ID__
+
+services:
+  sut:
+    image: ${SG_SUT_IMAGE:?set by npm run env:up}
+    ports:
+      # host:container. Change the container port if the app listens on another one.
+      - '127.0.0.1:__PORT__:__PORT__'
+    security_opt:
+      - no-new-privileges:true
+
+networks:
+  default:
+    # k6 and ZAP join this network and reach the app as http://sut:__PORT__ (an allow-listed host).
+    name: sg-net

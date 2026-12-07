@@ -1,0 +1,15 @@
+node_modules/
+.env
+.auth/
+test-results/
+playwright-report/
+blob-report/
+all-blob-reports/
+allure-results/
+allure-report/
+reports/
+.lighthouseci/
+packages/dashboard/dist/
+site/
+*.har
+.DS_Store

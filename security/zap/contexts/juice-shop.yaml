@@ -1,0 +1,85 @@
+# ZAP baseline for OWASP Juice Shop (Automation Framework plan).
+# Run by `npm run security:zap -- --mode baseline` in the pinned ZAP image on sg-net, with this folder mounted
+# read-only at /zap/wrk/sg and reports/zap at /zap/wrk/out:
+#   zap.sh -cmd -autorun /zap/wrk/sg/contexts/juice-shop.yaml
+# Environment:
+#   SG_ZAP_TARGET  base URL inside sg-net, e.g. http://sut:3000 (checked against the host allow-list first)
+#   SG_ZAP_AUTH    Authorization header value ("Bearer <jwt>") of a throwaway customer, so API responses are
+#                  inspected as a signed-in user. The runner always sets it; an empty value only means the
+#                  requests go out anonymous.
+# Passive only: the spiders discover pages and ZAP's passive rules inspect every response; nothing is attacked.
+# Active testing is the API scan (mode api). Alerts are triaged in security/zap/rules.tsv.
+env:
+  contexts:
+    - name: juice-shop
+      urls:
+        - ${SG_ZAP_TARGET}
+      includePaths:
+        - ${SG_ZAP_TARGET}.*
+      excludePaths:
+        - ${SG_ZAP_TARGET}/socket\.io.*
+        # Open redirect endpoint: would take the spider to external sites.
+        - ${SG_ZAP_TARGET}/redirect.*
+        # Account-changing GETs: a spider must never change the scanning user's password or erase the account.
+        - ${SG_ZAP_TARGET}/rest/user/change-password.*
+        - ${SG_ZAP_TARGET}/rest/user/erasure-request.*
+        - ${SG_ZAP_TARGET}/dataerasure.*
+  parameters:
+    failOnError: true
+    failOnWarning: false
+    progressToStdout: true
+
+jobs:
+  - type: passiveScan-config
+    parameters:
+      maxAlertsPerRule: 10
+      scanOnlyInScope: true
+
+  - type: replacer
+    parameters:
+      deleteAllRules: true
+    rules:
+      - description: ShopGuard throwaway customer
+        url: ${SG_ZAP_TARGET}.*
+        matchType: req_header
+        matchString: Authorization
+        matchRegex: false
+        replacementString: ${SG_ZAP_AUTH}
+
+  # Signed-in API responses the spiders cannot reach on their own (the SPA keeps its token in localStorage).
+  - type: requestor
+    requests:
+      - url: ${SG_ZAP_TARGET}/rest/user/whoami
+      - url: ${SG_ZAP_TARGET}/rest/order-history
+      - url: ${SG_ZAP_TARGET}/rest/wallet/balance
+      - url: ${SG_ZAP_TARGET}/api/Addresss
+      - url: ${SG_ZAP_TARGET}/api/Cards
+      - url: ${SG_ZAP_TARGET}/api/Deliverys
+      - url: ${SG_ZAP_TARGET}/rest/products/search?q=juice
+
+  - type: spider
+    parameters:
+      context: juice-shop
+      url: ${SG_ZAP_TARGET}
+      maxDuration: 3
+      maxDepth: 5
+
+  - type: spiderAjax
+    parameters:
+      context: juice-shop
+      url: ${SG_ZAP_TARGET}
+      browserId: firefox-headless
+      numberOfBrowsers: 2
+      maxDuration: 5
+      maxCrawlDepth: 5
+
+  - type: passiveScan-wait
+    parameters:
+      maxDuration: 10
+
+  - type: report
+    parameters:
+      template: traditional-json
+      reportDir: /zap/wrk/out
+      reportFile: zap-baseline.json
+      reportTitle: ShopGuard ZAP baseline - OWASP Juice Shop

@@ -1,0 +1,12 @@
+# Code owners are requested for review automatically.
+
+# Default owner
+*                         @mohammadtanzimrafi
+
+# Safety-relevant files: changes here can widen what heavy tools may hit or what the pipeline lets through.
+/packages/core/src/safety/  @mohammadtanzimrafi
+/thresholds/                @mohammadtanzimrafi
+/security/zap/rules.tsv     @mohammadtanzimrafi
+/targets/*/sut.json         @mohammadtanzimrafi
+/.github/                   @mohammadtanzimrafi
+/.gitleaks.toml             @mohammadtanzimrafi

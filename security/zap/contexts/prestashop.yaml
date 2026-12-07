@@ -1,0 +1,62 @@
+# ZAP baseline for PrestaShop (Automation Framework plan). Same runner and mounts as juice-shop.yaml:
+#   zap.sh -cmd -autorun /zap/wrk/sg/contexts/prestashop.yaml
+# Environment:
+#   SG_ZAP_TARGET  base URL inside sg-net, e.g. http://sut (checked against the host allow-list first)
+#   SG_ZAP_AUTH    Cookie header value of a signed-in throwaway customer (PrestaShop keeps its session in a
+#                  cookie, not in an Authorization header). An empty value only means the scan runs anonymous.
+# Passive only; the back office is out of scope. Alerts are triaged in security/zap/rules.tsv.
+env:
+  contexts:
+    - name: prestashop
+      urls:
+        - ${SG_ZAP_TARGET}
+      includePaths:
+        - ${SG_ZAP_TARGET}.*
+      excludePaths:
+        # Back office (PS_FOLDER_ADMIN in docker/compose.prestashop.yml).
+        - ${SG_ZAP_TARGET}/admin-sg.*
+        # Links that end the session or change the customer's data.
+        - .*[?&]mylogout.*
+        - .*controller=logout.*
+        - .*[?&]delete=1.*
+        - .*controller=identity.*
+        - .*controller=address.*[?&]delete.*
+  parameters:
+    failOnError: true
+    failOnWarning: false
+    progressToStdout: true
+
+jobs:
+  - type: passiveScan-config
+    parameters:
+      maxAlertsPerRule: 10
+      scanOnlyInScope: true
+
+  - type: replacer
+    parameters:
+      deleteAllRules: true
+    rules:
+      - description: ShopGuard throwaway customer session
+        url: ${SG_ZAP_TARGET}.*
+        matchType: req_header
+        matchString: Cookie
+        matchRegex: false
+        replacementString: ${SG_ZAP_AUTH}
+
+  - type: spider
+    parameters:
+      context: prestashop
+      url: ${SG_ZAP_TARGET}
+      maxDuration: 4
+      maxDepth: 5
+
+  - type: passiveScan-wait
+    parameters:
+      maxDuration: 10
+
+  - type: report
+    parameters:
+      template: traditional-json
+      reportDir: /zap/wrk/out
+      reportFile: zap-baseline.json
+      reportTitle: ShopGuard ZAP baseline - PrestaShop

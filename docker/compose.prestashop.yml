@@ -1,0 +1,56 @@
+# PrestaShop stack: the official image auto-installs a front office with demo products and a back office.
+# Start it with `npm run env:up -- --target prestashop`, which sets SG_SUT_IMAGE from targets/prestashop/sut.json
+# and passes SG_ADMIN_PASSWORD from .env. First start-up runs the installer and takes a few minutes.
+name: shopguard-prestashop
+
+services:
+  sut:
+    image: ${SG_SUT_IMAGE:?set by npm run env:up}
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - '127.0.0.1:8080:80'
+    environment:
+      PS_INSTALL_AUTO: '1'
+      PS_DOMAIN: localhost:8080
+      # Lets k6 and ZAP reach the shop as http://sut inside sg-net without a redirect to localhost:8080.
+      PS_HANDLE_DYNAMIC_DOMAIN: '1'
+      PS_FOLDER_ADMIN: admin-sg
+      PS_LANGUAGE: en
+      PS_COUNTRY: GB
+      PS_DEV_MODE: '0'
+      ADMIN_MAIL: admin@shopguard.test
+      ADMIN_PASSWD: ${SG_ADMIN_PASSWORD:?set SG_ADMIN_PASSWORD (see .env.example)}
+      DB_SERVER: db
+      DB_USER: root
+      DB_PASSWD: prestashop
+      DB_NAME: prestashop
+    healthcheck:
+      test: ['CMD-SHELL', 'curl -fsS -o /dev/null http://localhost/ || exit 1']
+      interval: 10s
+      timeout: 5s
+      retries: 30
+      start_period: 300s
+
+  db:
+    # Throwaway database on the internal network only (no published port), so its password is not a secret.
+    image: mysql:8.4.13@sha256:dda33f32f0a2dce4cdbf3ffc3ea4db2a99d8f3fa4f22ad41986995f5b9fa46e5
+    environment:
+      MYSQL_ROOT_PASSWORD: prestashop
+      MYSQL_DATABASE: prestashop
+    volumes:
+      - db-data:/var/lib/mysql
+    healthcheck:
+      test: ['CMD-SHELL', 'mysqladmin ping -h 127.0.0.1 -uroot -p"$$MYSQL_ROOT_PASSWORD" --silent']
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 30s
+
+volumes:
+  db-data:
+
+networks:
+  default:
+    name: sg-net

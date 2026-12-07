@@ -1,0 +1,74 @@
+# Snapshots (manual): regenerates visual baselines inside the pinned Playwright image, the only place
+# baselines are made (OS fonts and rendering must match the nightly comparison), and opens a PR so a human
+# reviews every image diff.
+name: Update visual baselines
+
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: Target pack
+        type: choice
+        options: [juice-shop, prestashop]
+        default: juice-shop
+
+permissions:
+  contents: read
+
+concurrency:
+  group: snapshots-${{ inputs.target }}
+  cancel-in-progress: true
+
+env:
+  SG_TARGET: ${{ inputs.target }}
+  SG_PROFILE: ci
+
+jobs:
+  update:
+    name: Regenerate ${{ inputs.target }} baselines
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pull-requests: write
+    env:
+      SG_ADMIN_PASSWORD: ${{ secrets.SG_ADMIN_PASSWORD }}
+      SG_REPORTERS: github
+      BASELINES: suites/generic/visual/baselines/${{ inputs.target }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - uses: ./.github/actions/setup
+        with:
+          browsers: ''
+
+      - run: npm run env:up
+
+      - name: Regenerate baselines in the Playwright image
+        run: |
+          docker run --rm --network host --ipc host --user "$(id -u):$(id -g)" \
+            -e CI -e HOME=/tmp -e SG_TARGET -e SG_PROFILE -e SG_ADMIN_PASSWORD -e SG_REPORTERS \
+            -v "$PWD:/work" -w /work "$(jq -r .playwright docker/images.json)" \
+            npx playwright test --project=visual-chromium --project=visual-pixel-7 --update-snapshots=changed
+
+      - name: Stop the stack
+        if: always()
+        run: npm run env:down
+
+      - name: Open a pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BRANCH: snapshots/${{ inputs.target }}-${{ github.run_number }}
+        run: |
+          git add --all "$BASELINES"
+          if git diff --cached --quiet; then
+            echo "Baselines are up to date; nothing to review." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git switch -c "$BRANCH"
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit --quiet -m "test(visual): update $SG_TARGET baselines"
+          git push origin "$BRANCH"
+          gh pr create --base "$GITHUB_REF_NAME" --head "$BRANCH" \
+            --title "test(visual): update $SG_TARGET baselines" \
+            --body "Baselines regenerated in the pinned Playwright image by [run $GITHUB_RUN_NUMBER]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID). Review every image in the Files tab before merging. Pull requests opened with the workflow token do not start other workflows: close and reopen this PR to run the PR gate."

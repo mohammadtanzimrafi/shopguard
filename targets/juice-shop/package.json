@@ -1,0 +1,15 @@
+{
+  "name": "@shopguard/target-juice-shop",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ShopGuard target pack for OWASP Juice Shop.",
+  "license": "MIT",
+  "main": "target.ts",
+  "types": "target.ts",
+  "dependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "1.65.2",
+    "@shopguard/core": "*",
+    "zod": "^4.6.7"
+  }
+}

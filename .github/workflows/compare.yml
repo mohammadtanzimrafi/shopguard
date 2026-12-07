@@ -1,0 +1,174 @@
+# Compare app versions: the same suite against the pinned release and an upgrade candidate, then a diff of every
+# result. Runs on Renovate's app-upgrade PRs (they change targets/<id>/sut.json) and on demand for any image. The
+# diff job fails while a result changed for the worse, so the upgrade PR stays red until someone has reviewed it.
+name: Compare app versions
+
+on:
+  pull_request:
+    paths:
+      - 'targets/*/sut.json'
+  workflow_dispatch:
+    inputs:
+      target:
+        description: Target pack
+        type: choice
+        options: [juice-shop, prestashop]
+        default: juice-shop
+      tag:
+        description: Candidate image tag (e.g. v20.3.0)
+        required: true
+      digest:
+        description: Candidate image digest (sha256:…)
+        required: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: compare-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  SG_PROFILE: ci
+
+jobs:
+  plan:
+    name: Resolve versions
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      target: ${{ steps.plan.outputs.target }}
+      pinned-tag: ${{ steps.plan.outputs.pinned-tag }}
+      pinned-digest: ${{ steps.plan.outputs.pinned-digest }}
+      candidate-tag: ${{ steps.plan.outputs.candidate-tag }}
+      candidate-digest: ${{ steps.plan.outputs.candidate-digest }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Read the pinned and candidate images
+        id: plan
+        env:
+          EVENT: ${{ github.event_name }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          INPUT_TARGET: ${{ inputs.target }}
+          INPUT_TAG: ${{ inputs.tag }}
+          INPUT_DIGEST: ${{ inputs.digest }}
+        run: |
+          set -euo pipefail
+          field() { node -e 'const pin = JSON.parse(require("fs").readFileSync(0, "utf8")); console.log(pin[process.argv[1]])' "$1"; }
+          if [ "$EVENT" = pull_request ]; then
+            # Renovate changes one target per PR: the pinned side is the base branch, the candidate this PR.
+            target=$(git diff --name-only "$BASE_SHA" HEAD -- 'targets/*/sut.json' | head -n 1 | cut -d/ -f2)
+            pinned=$(git show "$BASE_SHA:targets/$target/sut.json")
+            candidate_tag=$(field tag < "targets/$target/sut.json")
+            candidate_digest=$(field digest < "targets/$target/sut.json")
+          else
+            target=$INPUT_TARGET
+            pinned=$(cat "targets/$target/sut.json")
+            candidate_tag=$INPUT_TAG
+            candidate_digest=$INPUT_DIGEST
+          fi
+          pinned_tag=$(field tag <<< "$pinned")
+          pinned_digest=$(field digest <<< "$pinned")
+
+          [[ $target =~ ^[a-z0-9][a-z0-9-]*$ ]] || { echo "::error::No target pin changed"; exit 1; }
+          for tag in "$pinned_tag" "$candidate_tag"; do
+            [[ $tag =~ ^[A-Za-z0-9_][A-Za-z0-9._-]{0,127}$ ]] || { echo "::error::Invalid image tag: $tag"; exit 1; }
+          done
+          for digest in "$pinned_digest" "$candidate_digest"; do
+            [[ $digest =~ ^sha256:[a-f0-9]{64}$ ]] || { echo "::error::Digests must be sha256:<64 hex digits>"; exit 1; }
+          done
+          {
+            echo "target=$target"
+            echo "pinned-tag=$pinned_tag"
+            echo "pinned-digest=$pinned_digest"
+            echo "candidate-tag=$candidate_tag"
+            echo "candidate-digest=$candidate_digest"
+          } >> "$GITHUB_OUTPUT"
+          echo "Comparing $target $pinned_tag (pinned) with $candidate_tag (candidate)"
+
+  suite:
+    name: ${{ matrix.side }}
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        side: [pinned, candidate]
+    env:
+      SG_TARGET: ${{ needs.plan.outputs.target }}
+      # Overriding tag and digest starts that release; the expected app version follows the tag.
+      SG_SUT_TAG: ${{ matrix.side == 'pinned' && needs.plan.outputs.pinned-tag || needs.plan.outputs.candidate-tag }}
+      SG_SUT_DIGEST: ${{ matrix.side == 'pinned' && needs.plan.outputs.pinned-digest || needs.plan.outputs.candidate-digest }}
+      SG_ADMIN_PASSWORD: ${{ secrets.SG_ADMIN_PASSWORD }}
+      SG_REPORTERS: summary
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: ./.github/actions/setup
+        with:
+          browsers: chromium
+
+      - run: npm run env:up
+
+      # Failures are expected on the candidate side; the diff job judges them.
+      - name: Functional, accessibility and link suites
+        continue-on-error: true
+        run: npx playwright test --project=api --project=chromium --project=links --project=a11y
+
+      - name: Upload the functional report
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: compare-${{ matrix.side }}
+          path: reports/functional.json
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Stop the stack
+        if: always()
+        run: npm run env:down
+
+  diff:
+    name: Diff
+    needs: [plan, suite]
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: ./.github/actions/setup
+        with:
+          browsers: ''
+
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: compare-*
+          path: runs
+
+      - name: Compare results
+        env:
+          PINNED: ${{ needs.plan.outputs.pinned-tag }}
+          CANDIDATE: ${{ needs.plan.outputs.candidate-tag }}
+        run: >-
+          npm run compare --
+          --pinned runs/compare-pinned/functional.json --candidate runs/compare-candidate/functional.json
+          --pinned-label "$PINNED" --candidate-label "$CANDIDATE"
+
+      - name: Upload the comparison
+        if: ${{ !cancelled() }}
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: compare-diff
+          path: reports/compare.json
+          if-no-files-found: ignore
+          retention-days: 30

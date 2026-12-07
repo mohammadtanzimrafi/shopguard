@@ -1,0 +1,51 @@
+name: Set up ShopGuard
+description: Node from .nvmrc with the npm cache, locked dependencies, and Playwright browsers cached by version.
+
+inputs:
+  browsers:
+    description: Space-separated Playwright browsers to install (chromium, firefox, webkit). Empty installs none.
+    required: false
+    default: chromium
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+      with:
+        node-version-file: .nvmrc
+        cache: npm
+
+    - name: Install dependencies
+      shell: bash
+      run: npm ci --no-audit --no-fund
+      env:
+        HUSKY: '0'
+
+    - name: Read the Playwright version
+      id: playwright
+      if: inputs.browsers != ''
+      shell: bash
+      run: echo "version=$(node -p "require('./node_modules/@playwright/test/package.json').version")" >> "$GITHUB_OUTPUT"
+
+    - name: Cache Playwright browsers
+      id: cache
+      if: inputs.browsers != ''
+      uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      with:
+        path: ~/.cache/ms-playwright
+        key: playwright-${{ runner.os }}-${{ steps.playwright.outputs.version }}-${{ inputs.browsers }}
+
+    - name: Install browsers
+      if: inputs.browsers != '' && steps.cache.outputs.cache-hit != 'true'
+      shell: bash
+      run: npx playwright install --with-deps $BROWSERS
+      env:
+        BROWSERS: ${{ inputs.browsers }}
+
+    # Browsers come from the cache, but their OS libraries are not cached.
+    - name: Install browser system dependencies
+      if: inputs.browsers != '' && steps.cache.outputs.cache-hit == 'true'
+      shell: bash
+      run: npx playwright install-deps $BROWSERS
+      env:
+        BROWSERS: ${{ inputs.browsers }}
