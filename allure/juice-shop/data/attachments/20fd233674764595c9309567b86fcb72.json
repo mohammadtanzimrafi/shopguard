@@ -1,0 +1,249 @@
+[
+  {
+    "id": "label-content-name-mismatch",
+    "impact": "serious",
+    "tags": [
+      "cat.semantics",
+      "wcag21a",
+      "wcag253",
+      "EN-301-549",
+      "EN-9.2.5.3",
+      "RGAAv4",
+      "RGAA-6.1.5"
+    ],
+    "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+    "help": "Elements must have their visible text as part of their accessible name",
+    "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+    "nodes": [
+      {
+        "any": [
+          {
+            "id": "label-content-name-mismatch",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "serious",
+            "message": "Text inside the element is not included in the accessible name"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<button _ngcontent-ng-c1731522247=\"\" mat-button=\"\" routerlink=\"/search\" aria-label=\"Back to homepage\" class=\"mdc-button mat-mdc-button-base buttons nav-home-button mat-mdc-button mat-unthemed\" mat-ripple-loader-uninitialized=\"\" mat-ripple-loader-class-name=\"mat-mdc-button-ripple\">",
+        "target": [
+          ".nav-home-button"
+        ],
+        "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+      },
+      {
+        "any": [
+          {
+            "id": "label-content-name-mismatch",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "serious",
+            "message": "Text inside the element is not included in the accessible name"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<button _ngcontent-ng-c1731522247=\"\" mat-button=\"\" routerlink=\"/basket\" aria-label=\"Show the shopping cart\" class=\"mdc-button mat-mdc-button-base buttons nav-button mat-mdc-button mat-unthemed\" mat-ripple-loader-uninitialized=\"\" mat-ripple-loader-class-name=\"mat-mdc-button-ripple\">",
+        "target": [
+          "button[routerlink=\"/basket\"]"
+        ],
+        "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+      },
+      {
+        "any": [
+          {
+            "id": "label-content-name-mismatch",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "serious",
+            "message": "Text inside the element is not included in the accessible name"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<button _ngcontent-ng-c17315...=\"\" id=\"navbarLanguageButton\" mat-button=\"\" aria-label=\"Language selection m...\" mattooltipposition=\"below\" class=\"mdc-button mat-mdc-b...\" mat-ripple-loader-un...=\"\" mat-ripple-loader-cl...=\"mat-mdc-button-rippl...\" aria-haspopup=\"menu\" aria-expanded=\"false\" ...>",
+        "target": [
+          "#navbarLanguageButton"
+        ],
+        "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+      },
+      {
+        "any": [
+          {
+            "id": "label-content-name-mismatch",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "serious",
+            "message": "Text inside the element is not included in the accessible name"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<button _ngcontent-ng-c11813...=\"\" type=\"submit\" id=\"submitButton\" mat-raised-button=\"\" color=\"primary\" aria-label=\"Button to send the r...\" class=\"mdc-button mat-mdc-b...\" mat-ripple-loader-un...=\"\" mat-ripple-loader-cl...=\"mat-mdc-button-rippl...\" mat-ripple-loader-di...=\"\" disabled=\"true\">",
+        "target": [
+          "#submitButton"
+        ],
+        "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+      }
+    ]
+  },
+  {
+    "id": "label",
+    "impact": "critical",
+    "tags": [
+      "cat.forms",
+      "wcag2a",
+      "wcag412",
+      "section508",
+      "section508.22.n",
+      "TTv5",
+      "TT5.c",
+      "EN-301-549",
+      "EN-9.4.1.2",
+      "ACT",
+      "RGAAv4",
+      "RGAA-11.1.1"
+    ],
+    "description": "Ensure every form element has a label",
+    "help": "Form elements must have labels",
+    "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label?application=playwright",
+    "nodes": [
+      {
+        "any": [
+          {
+            "id": "implicit-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have an implicit (wrapped) <label>"
+          },
+          {
+            "id": "explicit-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have an explicit <label>"
+          },
+          {
+            "id": "aria-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "aria-label attribute does not exist or is empty"
+          },
+          {
+            "id": "aria-labelledby",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+          },
+          {
+            "id": "non-empty-title",
+            "data": {
+              "messageKey": "noAttr"
+            },
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element has no title attribute"
+          },
+          {
+            "id": "non-empty-placeholder",
+            "data": {
+              "messageKey": "emptyAttr"
+            },
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element has an empty placeholder attribute"
+          },
+          {
+            "id": "presentational-role",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "critical",
+        "html": "<input _ngcontent-ng-c1668053465=\"\" type=\"text\" autocapitalize=\"none\" placeholder=\"\" tabindex=\"-1\" class=\"ng-untouched ng-pristine ng-valid\">",
+        "target": [
+          "input[autocapitalize=\"none\"]"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element has an empty placeholder attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      },
+      {
+        "any": [
+          {
+            "id": "implicit-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have an implicit (wrapped) <label>"
+          },
+          {
+            "id": "explicit-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have an explicit <label>"
+          },
+          {
+            "id": "aria-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "aria-label attribute does not exist or is empty"
+          },
+          {
+            "id": "aria-labelledby",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+          },
+          {
+            "id": "non-empty-title",
+            "data": {
+              "messageKey": "noAttr"
+            },
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element has no title attribute"
+          },
+          {
+            "id": "non-empty-placeholder",
+            "data": {
+              "messageKey": "noAttr"
+            },
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element has no placeholder attribute"
+          },
+          {
+            "id": "presentational-role",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "critical",
+        "html": "<input _ngcontent-ng-c1181356724=\"\" type=\"range\" matsliderthumb=\"\" class=\"mdc-slider__input ng-untouched ng-pristine ng-valid\" aria-valuetext=\"1★\" step=\"1\" min=\"1\" max=\"5\" style=\"padding: 0px 16px; width: calc(100% + 10px); left: -21px;\">",
+        "target": [
+          ".mdc-slider__input"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element has no placeholder attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      }
+    ]
+  }
+]

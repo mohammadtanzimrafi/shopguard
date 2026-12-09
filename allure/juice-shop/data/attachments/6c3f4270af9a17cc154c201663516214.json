@@ -1,0 +1,469 @@
+[
+  {
+    "id": "image-alt",
+    "impact": "critical",
+    "tags": [
+      "cat.text-alternatives",
+      "wcag2a",
+      "wcag111",
+      "section508",
+      "section508.22.a",
+      "TTv5",
+      "TT7.a",
+      "TT7.b",
+      "EN-301-549",
+      "EN-9.1.1.1",
+      "ACT",
+      "RGAAv4",
+      "RGAA-1.1.1"
+    ],
+    "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+    "help": "Images must have alternative text",
+    "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=playwright",
+    "nodes": [
+      {
+        "any": [
+          {
+            "id": "has-alt",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have an alt attribute"
+          },
+          {
+            "id": "aria-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "aria-label attribute does not exist or is empty"
+          },
+          {
+            "id": "aria-labelledby",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+          },
+          {
+            "id": "non-empty-title",
+            "data": {
+              "messageKey": "noAttr"
+            },
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element has no title attribute"
+          },
+          {
+            "id": "presentational-role",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "critical",
+        "html": "<img _ngcontent-ng-c3147245152=\"\" class=\"g-image-item\" src=\"assets/public/images/carousel/1.jpg\" loading=\"lazy\" style=\"visibility: visible;\">",
+        "target": [
+          ".g-active-item > gallery-image[imagestate=\"success\"] > .g-image-item[loading=\"lazy\"]"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      },
+      {
+        "any": [
+          {
+            "id": "has-alt",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have an alt attribute"
+          },
+          {
+            "id": "aria-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "aria-label attribute does not exist or is empty"
+          },
+          {
+            "id": "aria-labelledby",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+          },
+          {
+            "id": "non-empty-title",
+            "data": {
+              "messageKey": "noAttr"
+            },
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element has no title attribute"
+          },
+          {
+            "id": "presentational-role",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "critical",
+        "html": "<img _ngcontent-ng-c3147245152=\"\" class=\"g-image-item\" src=\"assets/public/images/carousel/2.jpg\" loading=\"lazy\" style=\"visibility: visible;\">",
+        "target": [
+          "gallery-item[galleryindex=\"1\"] > gallery-image[imagestate=\"success\"] > .g-image-item[loading=\"lazy\"]"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      },
+      {
+        "any": [
+          {
+            "id": "has-alt",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have an alt attribute"
+          },
+          {
+            "id": "aria-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "aria-label attribute does not exist or is empty"
+          },
+          {
+            "id": "aria-labelledby",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+          },
+          {
+            "id": "non-empty-title",
+            "data": {
+              "messageKey": "noAttr"
+            },
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element has no title attribute"
+          },
+          {
+            "id": "presentational-role",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "critical",
+        "html": "<img _ngcontent-ng-c3147245152=\"\" class=\"g-image-item\" src=\"assets/public/images/carousel/3.jpg\" loading=\"lazy\" style=\"visibility: visible;\">",
+        "target": [
+          "gallery-item[galleryindex=\"2\"] > gallery-image[imagestate=\"success\"] > .g-image-item[loading=\"lazy\"]"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      }
+    ]
+  },
+  {
+    "id": "label-content-name-mismatch",
+    "impact": "serious",
+    "tags": [
+      "cat.semantics",
+      "wcag21a",
+      "wcag253",
+      "EN-301-549",
+      "EN-9.2.5.3",
+      "RGAAv4",
+      "RGAA-6.1.5"
+    ],
+    "description": "Ensure that elements labelled through their content must have their visible text as part of their accessible name",
+    "help": "Elements must have their visible text as part of their accessible name",
+    "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label-content-name-mismatch?application=playwright",
+    "nodes": [
+      {
+        "any": [
+          {
+            "id": "label-content-name-mismatch",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "serious",
+            "message": "Text inside the element is not included in the accessible name"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<button _ngcontent-ng-c1731522247=\"\" mat-button=\"\" routerlink=\"/search\" aria-label=\"Back to homepage\" class=\"mdc-button mat-mdc-button-base buttons nav-home-button mat-mdc-button mat-unthemed\" mat-ripple-loader-uninitialized=\"\" mat-ripple-loader-class-name=\"mat-mdc-button-ripple\">",
+        "target": [
+          ".nav-home-button"
+        ],
+        "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+      },
+      {
+        "any": [
+          {
+            "id": "label-content-name-mismatch",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "serious",
+            "message": "Text inside the element is not included in the accessible name"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<button _ngcontent-ng-c1731522247=\"\" mat-button=\"\" routerlink=\"/basket\" aria-label=\"Show the shopping cart\" class=\"mdc-button mat-mdc-button-base buttons nav-button mat-mdc-button mat-unthemed\" mat-ripple-loader-uninitialized=\"\" mat-ripple-loader-class-name=\"mat-mdc-button-ripple\">",
+        "target": [
+          "button[routerlink=\"/basket\"]"
+        ],
+        "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+      },
+      {
+        "any": [
+          {
+            "id": "label-content-name-mismatch",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "serious",
+            "message": "Text inside the element is not included in the accessible name"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<button _ngcontent-ng-c17315...=\"\" id=\"navbarLanguageButton\" mat-button=\"\" aria-label=\"Language selection m...\" mattooltipposition=\"below\" class=\"mdc-button mat-mdc-b...\" mat-ripple-loader-un...=\"\" mat-ripple-loader-cl...=\"mat-mdc-button-rippl...\" aria-haspopup=\"menu\" aria-expanded=\"false\" ...>",
+        "target": [
+          "#navbarLanguageButton"
+        ],
+        "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+      },
+      {
+        "any": [
+          {
+            "id": "label-content-name-mismatch",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "serious",
+            "message": "Text inside the element is not included in the accessible name"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<a _ngcontent-ng-c4014278996=\"\" href=\"ftp/legal.md\" aria-label=\"Link to the Terms of Use\" translate=\"\">Check out our boring terms of use if you are interested in such lame stuff.</a>",
+        "target": [
+          "a[href$=\"legal.md\"]"
+        ],
+        "failureSummary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+      }
+    ]
+  },
+  {
+    "id": "label",
+    "impact": "critical",
+    "tags": [
+      "cat.forms",
+      "wcag2a",
+      "wcag412",
+      "section508",
+      "section508.22.n",
+      "TTv5",
+      "TT5.c",
+      "EN-301-549",
+      "EN-9.4.1.2",
+      "ACT",
+      "RGAAv4",
+      "RGAA-11.1.1"
+    ],
+    "description": "Ensure every form element has a label",
+    "help": "Form elements must have labels",
+    "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/label?application=playwright",
+    "nodes": [
+      {
+        "any": [
+          {
+            "id": "implicit-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have an implicit (wrapped) <label>"
+          },
+          {
+            "id": "explicit-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element does not have an explicit <label>"
+          },
+          {
+            "id": "aria-label",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "aria-label attribute does not exist or is empty"
+          },
+          {
+            "id": "aria-labelledby",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+          },
+          {
+            "id": "non-empty-title",
+            "data": {
+              "messageKey": "noAttr"
+            },
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element has no title attribute"
+          },
+          {
+            "id": "non-empty-placeholder",
+            "data": {
+              "messageKey": "emptyAttr"
+            },
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element has an empty placeholder attribute"
+          },
+          {
+            "id": "presentational-role",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "critical",
+            "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "critical",
+        "html": "<input _ngcontent-ng-c1668053465=\"\" type=\"text\" autocapitalize=\"none\" placeholder=\"\" tabindex=\"-1\" class=\"ng-untouched ng-pristine ng-valid\">",
+        "target": [
+          "input"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element has an empty placeholder attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+      }
+    ]
+  },
+  {
+    "id": "link-in-text-block",
+    "impact": "serious",
+    "tags": [
+      "cat.color",
+      "wcag2a",
+      "wcag141",
+      "TTv5",
+      "TT13.a",
+      "EN-301-549",
+      "EN-9.1.4.1",
+      "RGAAv4",
+      "RGAA-10.6.1"
+    ],
+    "description": "Ensure links are distinguished from surrounding text in a way that does not rely on color",
+    "help": "Links must be distinguishable without relying on color",
+    "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/link-in-text-block?application=playwright",
+    "nodes": [
+      {
+        "any": [
+          {
+            "id": "link-in-text-block",
+            "data": {
+              "messageKey": "fgContrast",
+              "contrastRatio": 1.31,
+              "requiredContrastRatio": 3,
+              "nodeColor": "#70e000",
+              "parentColor": "#e3e2e6"
+            },
+            "relatedNodes": [
+              {
+                "html": "<p _ngcontent-ng-c4014278996=\"\" class=\"text-justify\">",
+                "target": [
+                  ".text-justify"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "The link has insufficient color contrast of 1.31:1 with the surrounding text. (Minimum contrast is 3:1, link text: #70e000, surrounding text: #e3e2e6)"
+          },
+          {
+            "id": "link-in-text-block-style",
+            "data": null,
+            "relatedNodes": [
+              {
+                "html": "<p _ngcontent-ng-c4014278996=\"\" class=\"text-justify\">",
+                "target": [
+                  ".text-justify"
+                ]
+              }
+            ],
+            "impact": "serious",
+            "message": "The link has no styling (such as underline) to distinguish it from the surrounding text"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<a _ngcontent-ng-c4014278996=\"\" href=\"ftp/legal.md\" aria-label=\"Link to the Terms of Use\" translate=\"\">Check out our boring terms of use if you are interested in such lame stuff.</a>",
+        "target": [
+          "a[href$=\"legal.md\"]"
+        ],
+        "failureSummary": "Fix any of the following:\n  The link has insufficient color contrast of 1.31:1 with the surrounding text. (Minimum contrast is 3:1, link text: #70e000, surrounding text: #e3e2e6)\n  The link has no styling (such as underline) to distinguish it from the surrounding text"
+      }
+    ]
+  },
+  {
+    "id": "scrollable-region-focusable",
+    "impact": "serious",
+    "tags": [
+      "cat.keyboard",
+      "wcag2a",
+      "wcag211",
+      "wcag213",
+      "TTv5",
+      "TT4.a",
+      "EN-301-549",
+      "EN-9.2.1.1",
+      "EN-9.2.1.3",
+      "RGAAv4",
+      "RGAA-7.3.2"
+    ],
+    "description": "Ensure elements that have scrollable content are accessible by keyboard in Safari",
+    "help": "Scrollable region must have keyboard access",
+    "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/scrollable-region-focusable?application=playwright",
+    "nodes": [
+      {
+        "any": [
+          {
+            "id": "focusable-content",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "serious",
+            "message": "Element should have focusable content"
+          },
+          {
+            "id": "focusable-element",
+            "data": null,
+            "relatedNodes": [],
+            "impact": "serious",
+            "message": "Element should be focusable"
+          }
+        ],
+        "all": [],
+        "none": [],
+        "impact": "serious",
+        "html": "<div _ngcontent-ng-c21912289=\"\" sliderintersectionobserver=\"\" sliderresizeobserver=\"\" class=\"g-slider\" centralised=\"false\">",
+        "target": [
+          ".g-slider"
+        ],
+        "failureSummary": "Fix any of the following:\n  Element should have focusable content\n  Element should be focusable"
+      }
+    ]
+  }
+]

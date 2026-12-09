@@ -1,0 +1,1 @@
+{"id":"a20f3d7146a7e12d8b878f352c528ffa.0bce05a80ebee77e4d86e581f2b1d8b0","fullName":"targets/juice-shop/tests/resilience/degradation.spec.ts › Graceful degradation › a slow product API still renders the catalogue","name":"a slow product API still renders the catalogue","status":"passed","testResultsByEnv":{"default":"2da92671a14acbcb7f626a040577975c"}}

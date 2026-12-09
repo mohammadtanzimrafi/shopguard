@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "runId": "20261209-052424-nightly-1",
+  "target": "juice-shop",
+  "targetVersion": "20.2.0",
+  "profile": "nightly",
+  "commit": "969455b0526f13c3426febea82c06b03c6ae99e1",
+  "branch": "main",
+  "createdAt": "2026-12-09T05:38:59.679Z",
+  "functional": {
+    "total": 383,
+    "passed": 381,
+    "failed": 0,
+    "flaky": 1,
+    "skipped": 1,
+    "knownDefects": 47,
+    "retries": 1,
+    "durationSec": 148,
+    "flakyRate": 0.0026,
+    "flakyTests": [
+      {
+        "title": "Languages › the catalogue switches to English and keeps its prices",
+        "project": "webkit",
+        "retries": 1
+      }
+    ],
+    "slowest": [
+      {
+        "title": "Languages › the catalogue switches to English and keeps its prices",
+        "project": "webkit",
+        "durationMs": 29610
+      },
+      {
+        "title": "Checkout journeys › a customer checks out with new address, saved card, one-day delivery",
+        "project": "webkit",
+        "durationMs": 18768
+      },
+      {
+        "title": "Privacy in the browser › the basket page never shows another customer's basket",
+        "project": "webkit",
+        "durationMs": 16884
+      },
+      {
+        "title": "OWASP Juice Shop: declared pages › home loads without console errors",
+        "project": "webkit",
+        "durationMs": 16499
+      },
+      {
+        "title": "Account journeys › a customer logs in, sees their account and logs out",
+        "project": "webkit",
+        "durationMs": 16492
+      },
+      {
+        "title": "Privacy in the browser › the basket page never shows another customer's basket",
+        "project": "firefox",
+        "durationMs": 14898
+      },
+      {
+        "title": "Account journeys › a customer whose e-mail contains '+' can reset a forgotten password",
+        "project": "webkit",
+        "durationMs": 14809
+      },
+      {
+        "title": "After-purchase journeys › an order can be tracked from the order history",
+        "project": "iphone-14",
+        "durationMs": 14505
+      },
+      {
+        "title": "OWASP Juice Shop: declared pages › search loads without console errors",
+        "project": "webkit",
+        "durationMs": 14310
+      },
+      {
+        "title": "Catalogue journeys › a customer writes a review that is shown under their e-mail",
+        "project": "webkit",
+        "durationMs": 14153
+      }
+    ]
+  },
+  "a11y": {
+    "pages": 9,
+    "newViolations": 0,
+    "baselineViolations": 23
+  },
+  "visual": {
+    "snapshots": 12,
+    "diffs": 12
+  },
+  "performance": {
+    "searchP95Ms": 6,
+    "errorRate": 0,
+    "lcpMs": {
+      "home": 1491,
+      "login": 1227,
+      "about": 1289
+    },
+    "clsScore": {
+      "home": 0.073,
+      "login": 0.006,
+      "about": 0.003
+    }
+  },
+  "links": {
+    "allure": "https://mohammadtanzimrafi.github.io/shopguard/allure/juice-shop/",
+    "run": "https://github.com/mohammadtanzimrafi/shopguard/actions/runs/48235757065",
+    "dashboard": "https://mohammadtanzimrafi.github.io/shopguard/"
+  }
+}
