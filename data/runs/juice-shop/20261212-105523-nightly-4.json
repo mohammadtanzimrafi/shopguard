@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "runId": "20261212-105523-nightly-4",
+  "target": "juice-shop",
+  "targetVersion": "20.2.0",
+  "profile": "nightly",
+  "commit": "969455b0526f13c3426febea82c06b03c6ae99e1",
+  "branch": "main",
+  "createdAt": "2026-12-12T11:09:55.751Z",
+  "functional": {
+    "total": 383,
+    "passed": 382,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 1,
+    "knownDefects": 47,
+    "retries": 0,
+    "durationSec": 151,
+    "flakyRate": 0,
+    "flakyTests": [],
+    "slowest": [
+      {
+        "title": "Privacy in the browser › the basket page never shows another customer's basket",
+        "project": "webkit",
+        "durationMs": 15882
+      },
+      {
+        "title": "Account journeys › a customer whose e-mail contains '+' can reset a forgotten password",
+        "project": "webkit",
+        "durationMs": 15347
+      },
+      {
+        "title": "Privacy in the browser › the basket page never shows another customer's basket",
+        "project": "firefox",
+        "durationMs": 15275
+      },
+      {
+        "title": "Account journeys › a customer whose e-mail contains '+' can reset a forgotten password",
+        "project": "firefox",
+        "durationMs": 14311
+      },
+      {
+        "title": "Checkout journeys › a customer checks out with new address, saved card, one-day delivery",
+        "project": "webkit",
+        "durationMs": 14307
+      },
+      {
+        "title": "Languages › the catalogue switches to English and keeps its prices",
+        "project": "webkit",
+        "durationMs": 14238
+      },
+      {
+        "title": "Privacy in the browser › the basket page never shows another customer's basket",
+        "project": "iphone-14",
+        "durationMs": 14105
+      },
+      {
+        "title": "After-purchase journeys › an order can be tracked from the order history",
+        "project": "iphone-14",
+        "durationMs": 13391
+      },
+      {
+        "title": "Account journeys › a customer whose e-mail contains '+' can reset a forgotten password",
+        "project": "iphone-14",
+        "durationMs": 13076
+      },
+      {
+        "title": "Checkout journeys › a customer checks out with saved address, new card, fast delivery",
+        "project": "pixel-7",
+        "durationMs": 12898
+      }
+    ]
+  },
+  "a11y": {
+    "pages": 9,
+    "newViolations": 0,
+    "baselineViolations": 24
+  },
+  "visual": {
+    "snapshots": 12,
+    "diffs": 12
+  },
+  "performance": {
+    "searchP95Ms": 6,
+    "errorRate": 0,
+    "lcpMs": {
+      "home": 1449,
+      "login": 1169,
+      "about": 1248
+    },
+    "clsScore": {
+      "home": 0.071,
+      "login": 0.008,
+      "about": 0.005
+    }
+  },
+  "links": {
+    "allure": "https://mohammadtanzimrafi.github.io/shopguard/allure/juice-shop/",
+    "run": "https://github.com/mohammadtanzimrafi/shopguard/actions/runs/48965730994",
+    "dashboard": "https://mohammadtanzimrafi.github.io/shopguard/"
+  }
+}
