@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 1,
+  "runId": "20261213-090010-nightly-5",
+  "target": "juice-shop",
+  "targetVersion": "20.2.0",
+  "profile": "nightly",
+  "commit": "969455b0526f13c3426febea82c06b03c6ae99e1",
+  "branch": "main",
+  "createdAt": "2026-12-13T09:14:45.982Z",
+  "functional": {
+    "total": 383,
+    "passed": 381,
+    "failed": 0,
+    "flaky": 1,
+    "skipped": 1,
+    "knownDefects": 47,
+    "retries": 1,
+    "durationSec": 135,
+    "flakyRate": 0.0026,
+    "flakyTests": [
+      {
+        "title": "Languages › the catalogue switches to English and keeps its prices",
+        "project": "webkit",
+        "retries": 1
+      }
+    ],
+    "slowest": [
+      {
+        "title": "Languages › the catalogue switches to English and keeps its prices",
+        "project": "webkit",
+        "durationMs": 31080
+      },
+      {
+        "title": "Checkout journeys › a customer checks out with new address, saved card, one-day delivery",
+        "project": "webkit",
+        "durationMs": 17628
+      },
+      {
+        "title": "Account journeys › a customer logs in, sees their account and logs out",
+        "project": "webkit",
+        "durationMs": 17131
+      },
+      {
+        "title": "Privacy in the browser › the basket page never shows another customer's basket",
+        "project": "webkit",
+        "durationMs": 16983
+      },
+      {
+        "title": "OWASP Juice Shop: declared pages › search loads without console errors",
+        "project": "webkit",
+        "durationMs": 15759
+      },
+      {
+        "title": "Checkout journeys › a customer checks out with saved address, new card, fast delivery",
+        "project": "webkit",
+        "durationMs": 15032
+      },
+      {
+        "title": "OWASP Juice Shop: declared pages › home loads without console errors",
+        "project": "webkit",
+        "durationMs": 15015
+      },
+      {
+        "title": "Privacy in the browser › the basket page never shows another customer's basket",
+        "project": "firefox",
+        "durationMs": 14779
+      },
+      {
+        "title": "Account journeys › a customer whose e-mail contains '+' can reset a forgotten password",
+        "project": "webkit",
+        "durationMs": 14496
+      },
+      {
+        "title": "Checkout journeys › a customer checks out with saved address, new card, fast delivery",
+        "project": "iphone-14",
+        "durationMs": 14158
+      }
+    ]
+  },
+  "a11y": {
+    "pages": 9,
+    "newViolations": 0,
+    "baselineViolations": 24
+  },
+  "visual": {
+    "snapshots": 12,
+    "diffs": 12
+  },
+  "performance": {
+    "searchP95Ms": 5,
+    "errorRate": 0,
+    "lcpMs": {
+      "home": 1434,
+      "login": 1124,
+      "about": 1237
+    },
+    "clsScore": {
+      "home": 0.073,
+      "login": 0.006,
+      "about": 0.003
+    }
+  },
+  "links": {
+    "allure": "https://mohammadtanzimrafi.github.io/shopguard/allure/juice-shop/",
+    "run": "https://github.com/mohammadtanzimrafi/shopguard/actions/runs/49090128212",
+    "dashboard": "https://mohammadtanzimrafi.github.io/shopguard/"
+  }
+}
