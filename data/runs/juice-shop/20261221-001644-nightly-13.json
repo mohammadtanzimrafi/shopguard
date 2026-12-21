@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "runId": "20261221-001644-nightly-13",
+  "target": "juice-shop",
+  "targetVersion": "20.2.0",
+  "profile": "nightly",
+  "commit": "969455b0526f13c3426febea82c06b03c6ae99e1",
+  "branch": "main",
+  "createdAt": "2026-12-21T00:31:44.690Z",
+  "functional": {
+    "total": 383,
+    "passed": 382,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 1,
+    "knownDefects": 47,
+    "retries": 0,
+    "durationSec": 144,
+    "flakyRate": 0,
+    "flakyTests": [],
+    "slowest": [
+      {
+        "title": "Privacy in the browser › the basket page never shows another customer's basket",
+        "project": "firefox",
+        "durationMs": 16049
+      },
+      {
+        "title": "OWASP Juice Shop: declared pages › search loads without console errors",
+        "project": "webkit",
+        "durationMs": 14709
+      },
+      {
+        "title": "Privacy in the browser › the basket page never shows another customer's basket",
+        "project": "webkit",
+        "durationMs": 14464
+      },
+      {
+        "title": "Account journeys › a customer whose e-mail contains '+' can reset a forgotten password",
+        "project": "firefox",
+        "durationMs": 14307
+      },
+      {
+        "title": "OWASP Juice Shop: declared pages › home loads without console errors",
+        "project": "webkit",
+        "durationMs": 14209
+      },
+      {
+        "title": "Account journeys › a customer whose e-mail contains '+' can reset a forgotten password",
+        "project": "webkit",
+        "durationMs": 13308
+      },
+      {
+        "title": "Privacy in the browser › the basket page never shows another customer's basket",
+        "project": "iphone-14",
+        "durationMs": 13254
+      },
+      {
+        "title": "Languages › the catalogue switches to English and keeps its prices",
+        "project": "webkit",
+        "durationMs": 12971
+      },
+      {
+        "title": "Checkout journeys › a customer checks out with new address, saved card, one-day delivery",
+        "project": "webkit",
+        "durationMs": 12698
+      },
+      {
+        "title": "After-purchase journeys › an order can be tracked from the order history",
+        "project": "iphone-14",
+        "durationMs": 12586
+      }
+    ]
+  },
+  "a11y": {
+    "pages": 9,
+    "newViolations": 0,
+    "baselineViolations": 23
+  },
+  "visual": {
+    "snapshots": 12,
+    "diffs": 12
+  },
+  "performance": {
+    "searchP95Ms": 7,
+    "errorRate": 0,
+    "lcpMs": {
+      "home": 1474,
+      "login": 1230,
+      "about": 1259
+    },
+    "clsScore": {
+      "home": 0.073,
+      "login": 0.008,
+      "about": 0.003
+    }
+  },
+  "links": {
+    "allure": "https://mohammadtanzimrafi.github.io/shopguard/allure/juice-shop/",
+    "run": "https://github.com/mohammadtanzimrafi/shopguard/actions/runs/50699749573",
+    "dashboard": "https://mohammadtanzimrafi.github.io/shopguard/"
+  }
+}
