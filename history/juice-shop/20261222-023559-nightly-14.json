@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "runId": "20261222-023559-nightly-14",
+  "target": "juice-shop",
+  "targetVersion": "20.2.0",
+  "profile": "nightly",
+  "commit": "969455b0526f13c3426febea82c06b03c6ae99e1",
+  "branch": "main",
+  "createdAt": "2026-12-22T02:51:05.444Z",
+  "functional": {
+    "total": 383,
+    "passed": 382,
+    "failed": 0,
+    "flaky": 0,
+    "skipped": 1,
+    "knownDefects": 47,
+    "retries": 0,
+    "durationSec": 144,
+    "flakyRate": 0,
+    "flakyTests": [],
+    "slowest": [
+      {
+        "title": "Checkout journeys › a customer checks out with new address, saved card, one-day delivery",
+        "project": "webkit",
+        "durationMs": 16517
+      },
+      {
+        "title": "Checkout journeys › a customer checks out with saved address, new card, fast delivery",
+        "project": "iphone-14",
+        "durationMs": 16007
+      },
+      {
+        "title": "Privacy in the browser › the basket page never shows another customer's basket",
+        "project": "iphone-14",
+        "durationMs": 15950
+      },
+      {
+        "title": "Languages › the catalogue switches to English and keeps its prices",
+        "project": "webkit",
+        "durationMs": 15517
+      },
+      {
+        "title": "Checkout journeys › a customer checks out with new address, saved card, one-day delivery",
+        "project": "iphone-14",
+        "durationMs": 15350
+      },
+      {
+        "title": "After-purchase journeys › an order can be tracked from the order history",
+        "project": "iphone-14",
+        "durationMs": 15040
+      },
+      {
+        "title": "Privacy in the browser › the basket page never shows another customer's basket",
+        "project": "webkit",
+        "durationMs": 14962
+      },
+      {
+        "title": "Account journeys › a customer whose e-mail contains '+' can reset a forgotten password",
+        "project": "iphone-14",
+        "durationMs": 14758
+      },
+      {
+        "title": "Checkout journeys › a customer checks out with saved address, new card, fast delivery",
+        "project": "webkit",
+        "durationMs": 14685
+      },
+      {
+        "title": "OWASP Juice Shop: declared pages › home loads without console errors",
+        "project": "webkit",
+        "durationMs": 14467
+      }
+    ]
+  },
+  "a11y": {
+    "pages": 9,
+    "newViolations": 0,
+    "baselineViolations": 25
+  },
+  "visual": {
+    "snapshots": 12,
+    "diffs": 12
+  },
+  "performance": {
+    "searchP95Ms": 6,
+    "errorRate": 0,
+    "lcpMs": {
+      "home": 1506,
+      "login": 1191,
+      "about": 1244
+    },
+    "clsScore": {
+      "home": 0.073,
+      "login": 0.006,
+      "about": 0.003
+    }
+  },
+  "links": {
+    "allure": "https://mohammadtanzimrafi.github.io/shopguard/allure/juice-shop/",
+    "run": "https://github.com/mohammadtanzimrafi/shopguard/actions/runs/50955421727",
+    "dashboard": "https://mohammadtanzimrafi.github.io/shopguard/"
+  }
+}
