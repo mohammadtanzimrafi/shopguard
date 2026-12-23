@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "runId": "20261223-010845-nightly-15",
+  "target": "juice-shop",
+  "targetVersion": "20.2.0",
+  "profile": "nightly",
+  "commit": "969455b0526f13c3426febea82c06b03c6ae99e1",
+  "branch": "main",
+  "createdAt": "2026-12-23T01:23:32.913Z",
+  "functional": {
+    "total": 383,
+    "passed": 380,
+    "failed": 0,
+    "flaky": 2,
+    "skipped": 1,
+    "knownDefects": 47,
+    "retries": 2,
+    "durationSec": 119,
+    "flakyRate": 0.0052,
+    "flakyTests": [
+      {
+        "title": "Checkout journeys › a customer checks out with saved address, wallet, standard delivery",
+        "project": "firefox",
+        "retries": 1
+      },
+      {
+        "title": "Checkout journeys › a customer checks out with saved address, wallet, standard delivery",
+        "project": "webkit",
+        "retries": 1
+      }
+    ],
+    "slowest": [
+      {
+        "title": "Checkout journeys › a customer checks out with saved address, wallet, standard delivery",
+        "project": "firefox",
+        "durationMs": 18701
+      },
+      {
+        "title": "Checkout journeys › a customer checks out with saved address, wallet, standard delivery",
+        "project": "webkit",
+        "durationMs": 17518
+      },
+      {
+        "title": "Privacy in the browser › the basket page never shows another customer's basket",
+        "project": "firefox",
+        "durationMs": 15991
+      },
+      {
+        "title": "Privacy in the browser › the basket page never shows another customer's basket",
+        "project": "webkit",
+        "durationMs": 14630
+      },
+      {
+        "title": "After-purchase journeys › an order can be tracked from the order history",
+        "project": "iphone-14",
+        "durationMs": 14286
+      },
+      {
+        "title": "Account journeys › a customer whose e-mail contains '+' can reset a forgotten password",
+        "project": "firefox",
+        "durationMs": 14153
+      },
+      {
+        "title": "Privacy in the browser › the basket page never shows another customer's basket",
+        "project": "iphone-14",
+        "durationMs": 14145
+      },
+      {
+        "title": "Account journeys › a customer logs in, sees their account and logs out",
+        "project": "webkit",
+        "durationMs": 13966
+      },
+      {
+        "title": "Languages › the catalogue switches to English and keeps its prices",
+        "project": "webkit",
+        "durationMs": 13922
+      },
+      {
+        "title": "Account journeys › a customer whose e-mail contains '+' can reset a forgotten password",
+        "project": "webkit",
+        "durationMs": 13763
+      }
+    ]
+  },
+  "a11y": {
+    "pages": 9,
+    "newViolations": 0,
+    "baselineViolations": 23
+  },
+  "visual": {
+    "snapshots": 12,
+    "diffs": 12
+  },
+  "performance": {
+    "searchP95Ms": 8,
+    "errorRate": 0,
+    "lcpMs": {
+      "home": 1474,
+      "login": 1155,
+      "about": 1232
+    },
+    "clsScore": {
+      "home": 0.073,
+      "login": 0.006,
+      "about": 0.003
+    }
+  },
+  "links": {
+    "allure": "https://mohammadtanzimrafi.github.io/shopguard/allure/juice-shop/",
+    "run": "https://github.com/mohammadtanzimrafi/shopguard/actions/runs/51215356675",
+    "dashboard": "https://mohammadtanzimrafi.github.io/shopguard/"
+  }
+}
