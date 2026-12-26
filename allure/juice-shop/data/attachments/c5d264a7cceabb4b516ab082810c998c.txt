@@ -1,0 +1,2 @@
+[shopguard] worker 1 customer: sg+20261226-005850-nightly-18-w1-1@shopguard.test
+[shopguard] worker 1 customerB: sg+20261226-005850-nightly-18-w1-2@shopguard.test
