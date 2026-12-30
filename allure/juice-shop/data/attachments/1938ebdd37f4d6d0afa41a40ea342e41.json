@@ -1,0 +1,5487 @@
+{
+  "log": {
+    "version": "1.2",
+    "creator": {
+      "name": "Playwright",
+      "version": "1.65.2"
+    },
+    "browser": {
+      "name": "chromium",
+      "version": "159.0.8154.6"
+    },
+    "pages": [
+      {
+        "startedDateTime": "2026-12-30T01:48:50.530Z",
+        "id": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "title": "OWASP Juice Shop",
+        "pageTimings": {
+          "onContentLoad": 1283,
+          "onLoad": 1696
+        }
+      }
+    ],
+    "entries": [
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:50.567Z",
+        "time": 14.053999999999998,
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:3000/",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "document"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "navigate"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "none"
+            },
+            {
+              "name": "Sec-Fetch-User",
+              "value": "?1"
+            },
+            {
+              "name": "Upgrade-Insecure-Requests",
+              "value": "1"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [],
+          "headersSize": 747,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Accept-Ranges",
+              "value": "bytes"
+            },
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "public, max-age=0"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Encoding",
+              "value": "br"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html; charset=UTF-8"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:50 GMT"
+            },
+            {
+              "name": "ETag",
+              "value": "W/\"24b1-1a2c4a23bb5\""
+            },
+            {
+              "name": "Feature-Policy",
+              "value": "payment 'self'"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "Last-Modified",
+              "value": "Wed, 30 Dec 2026 01:48:16 GMT"
+            },
+            {
+              "name": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "name": "Vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "name": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "name": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "X-Recruiting",
+              "value": "/#/jobs"
+            }
+          ],
+          "content": {
+            "size": 9393,
+            "mimeType": "text/html; charset=UTF-8",
+            "compression": 6507
+          },
+          "headersSize": 495,
+          "bodySize": 2886,
+          "redirectURL": "",
+          "_transferSize": 3381
+        },
+        "cache": {},
+        "timings": {
+          "dns": 0.052,
+          "connect": 0.2,
+          "ssl": 1.825,
+          "send": 0,
+          "wait": 6.933,
+          "receive": 5.044
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 2424.212,
+        "_resourceType": "document",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:50.598Z",
+        "time": 98.496,
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:3000/polyfills.js",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "Origin",
+              "value": "http://localhost:3000"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "script"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [],
+          "headersSize": 632,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Accept-Ranges",
+              "value": "bytes"
+            },
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "public, max-age=0"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Encoding",
+              "value": "br"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/javascript; charset=UTF-8"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:50 GMT"
+            },
+            {
+              "name": "ETag",
+              "value": "W/\"8719-19fed9cdc20\""
+            },
+            {
+              "name": "Feature-Policy",
+              "value": "payment 'self'"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "Last-Modified",
+              "value": "Mon, 10 Aug 2026 21:38:28 GMT"
+            },
+            {
+              "name": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "name": "Vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "name": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "name": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "X-Recruiting",
+              "value": "/#/jobs"
+            }
+          ],
+          "content": {
+            "size": 34585,
+            "mimeType": "application/javascript; charset=UTF-8",
+            "compression": 21662
+          },
+          "headersSize": 508,
+          "bodySize": 12923,
+          "redirectURL": "",
+          "_transferSize": 13431
+        },
+        "cache": {},
+        "timings": {
+          "dns": -1,
+          "connect": -1,
+          "ssl": -1,
+          "send": 0,
+          "wait": 23.551,
+          "receive": 74.945
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 2523.145,
+        "_resourceType": "script",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:50.621Z",
+        "time": 86.027,
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:3000/scripts.js",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "script"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "no-cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [],
+          "headersSize": 602,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Accept-Ranges",
+              "value": "bytes"
+            },
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "public, max-age=0"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Encoding",
+              "value": "br"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/javascript; charset=UTF-8"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:50 GMT"
+            },
+            {
+              "name": "ETag",
+              "value": "W/\"50dc-19fed9cdc20\""
+            },
+            {
+              "name": "Feature-Policy",
+              "value": "payment 'self'"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "Last-Modified",
+              "value": "Mon, 10 Aug 2026 21:38:28 GMT"
+            },
+            {
+              "name": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "name": "Vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "name": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "name": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "X-Recruiting",
+              "value": "/#/jobs"
+            }
+          ],
+          "content": {
+            "size": 20700,
+            "mimeType": "application/javascript; charset=UTF-8",
+            "compression": 13654
+          },
+          "headersSize": 508,
+          "bodySize": 7046,
+          "redirectURL": "",
+          "_transferSize": 7554
+        },
+        "cache": {},
+        "timings": {
+          "dns": 0.005,
+          "connect": 0.58,
+          "ssl": 2.036,
+          "send": 0,
+          "wait": 27.755,
+          "receive": 55.651
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 2532.332,
+        "_resourceType": "script",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:50.621Z",
+        "time": 233.03199999999998,
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:3000/main.js",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "Origin",
+              "value": "http://localhost:3000"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "script"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [],
+          "headersSize": 627,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Accept-Ranges",
+              "value": "bytes"
+            },
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "public, max-age=0"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Encoding",
+              "value": "br"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/javascript; charset=UTF-8"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:50 GMT"
+            },
+            {
+              "name": "ETag",
+              "value": "W/\"126daa-19fed9cdc20\""
+            },
+            {
+              "name": "Feature-Policy",
+              "value": "payment 'self'"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "Last-Modified",
+              "value": "Mon, 10 Aug 2026 21:38:28 GMT"
+            },
+            {
+              "name": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "name": "Vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "name": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "name": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "X-Recruiting",
+              "value": "/#/jobs"
+            }
+          ],
+          "content": {
+            "size": 1207722,
+            "mimeType": "application/javascript; charset=UTF-8",
+            "compression": 922493
+          },
+          "headersSize": 510,
+          "bodySize": 285229,
+          "redirectURL": "",
+          "_transferSize": 285739
+        },
+        "cache": {},
+        "timings": {
+          "dns": 0,
+          "connect": 0.663,
+          "ssl": 1.663,
+          "send": 0,
+          "wait": 130.684,
+          "receive": 100.022
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 2532.536,
+        "_resourceType": "script",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:50.656Z",
+        "time": 83.888,
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:3000/styles.css",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "text/css,*/*;q=0.1"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "style"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "no-cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [],
+          "headersSize": 616,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Accept-Ranges",
+              "value": "bytes"
+            },
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "public, max-age=0"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Encoding",
+              "value": "br"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/css; charset=UTF-8"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:50 GMT"
+            },
+            {
+              "name": "ETag",
+              "value": "W/\"24f14-19fed9cdc20\""
+            },
+            {
+              "name": "Feature-Policy",
+              "value": "payment 'self'"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "Last-Modified",
+              "value": "Mon, 10 Aug 2026 21:38:28 GMT"
+            },
+            {
+              "name": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "name": "Vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "name": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "name": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "X-Recruiting",
+              "value": "/#/jobs"
+            }
+          ],
+          "content": {
+            "size": 151316,
+            "mimeType": "text/css; charset=UTF-8",
+            "compression": 129240
+          },
+          "headersSize": 495,
+          "bodySize": 22076,
+          "redirectURL": "",
+          "_transferSize": 22571
+        },
+        "cache": {},
+        "timings": {
+          "dns": 0.006,
+          "connect": 7.516,
+          "ssl": 8.597,
+          "send": 0,
+          "wait": 46.271,
+          "receive": 21.498
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 2532.775,
+        "_resourceType": "stylesheet",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:51.078Z",
+        "time": 12.44,
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:3000/rolldown-runtime-BoHGiXSq.js",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "Origin",
+              "value": "http://localhost:3000"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/main.js"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "script"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [],
+          "headersSize": 655,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Accept-Ranges",
+              "value": "bytes"
+            },
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "public, max-age=0"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Length",
+              "value": "250"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/javascript; charset=UTF-8"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:51 GMT"
+            },
+            {
+              "name": "ETag",
+              "value": "W/\"fa-19fed9cdc20\""
+            },
+            {
+              "name": "Feature-Policy",
+              "value": "payment 'self'"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "Last-Modified",
+              "value": "Mon, 10 Aug 2026 21:38:28 GMT"
+            },
+            {
+              "name": "Vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "name": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "name": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "X-Recruiting",
+              "value": "/#/jobs"
+            }
+          ],
+          "content": {
+            "size": 250,
+            "mimeType": "application/javascript; charset=UTF-8",
+            "compression": 0
+          },
+          "headersSize": 477,
+          "bodySize": 250,
+          "redirectURL": "",
+          "_transferSize": 727
+        },
+        "cache": {},
+        "timings": {
+          "dns": -1,
+          "connect": -1,
+          "ssl": -1,
+          "send": 0,
+          "wait": 3.362,
+          "receive": 9.078
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 2975.545,
+        "_resourceType": "script",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:51.078Z",
+        "time": 21.899,
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:3000/chunk-DBPdFzgj.js",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "Origin",
+              "value": "http://localhost:3000"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/main.js"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "script"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [],
+          "headersSize": 644,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Accept-Ranges",
+              "value": "bytes"
+            },
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "public, max-age=0"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Encoding",
+              "value": "br"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/javascript; charset=UTF-8"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:51 GMT"
+            },
+            {
+              "name": "ETag",
+              "value": "W/\"99a-19fed9cdc20\""
+            },
+            {
+              "name": "Feature-Policy",
+              "value": "payment 'self'"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "Last-Modified",
+              "value": "Mon, 10 Aug 2026 21:38:28 GMT"
+            },
+            {
+              "name": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "name": "Vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "name": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "name": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "X-Recruiting",
+              "value": "/#/jobs"
+            }
+          ],
+          "content": {
+            "size": 2458,
+            "mimeType": "application/javascript; charset=UTF-8",
+            "compression": 1217
+          },
+          "headersSize": 507,
+          "bodySize": 1241,
+          "redirectURL": "",
+          "_transferSize": 1748
+        },
+        "cache": {},
+        "timings": {
+          "dns": -1,
+          "connect": -1,
+          "ssl": -1,
+          "send": 0,
+          "wait": 17.749,
+          "receive": 4.15
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 2975.696,
+        "_resourceType": "script",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:51.078Z",
+        "time": 56.775000000000006,
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:3000/chunk-eYAgyLdn.js",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "Origin",
+              "value": "http://localhost:3000"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/main.js"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "script"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [],
+          "headersSize": 644,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Accept-Ranges",
+              "value": "bytes"
+            },
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "public, max-age=0"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Encoding",
+              "value": "br"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/javascript; charset=UTF-8"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:51 GMT"
+            },
+            {
+              "name": "ETag",
+              "value": "W/\"59984-19fed9cdc20\""
+            },
+            {
+              "name": "Feature-Policy",
+              "value": "payment 'self'"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "Last-Modified",
+              "value": "Mon, 10 Aug 2026 21:38:28 GMT"
+            },
+            {
+              "name": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "name": "Vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "name": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "name": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "X-Recruiting",
+              "value": "/#/jobs"
+            }
+          ],
+          "content": {
+            "size": 366980,
+            "mimeType": "application/javascript; charset=UTF-8",
+            "compression": 258129
+          },
+          "headersSize": 509,
+          "bodySize": 108851,
+          "redirectURL": "",
+          "_transferSize": 109360
+        },
+        "cache": {},
+        "timings": {
+          "dns": -1,
+          "connect": -1,
+          "ssl": -1,
+          "send": 0,
+          "wait": 29.396,
+          "receive": 27.379
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 2975.777,
+        "_resourceType": "script",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:51.078Z",
+        "time": 23.065,
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:3000/chunk-DAJ4olp_.js",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "Origin",
+              "value": "http://localhost:3000"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/main.js"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "script"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [],
+          "headersSize": 644,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Accept-Ranges",
+              "value": "bytes"
+            },
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "public, max-age=0"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Encoding",
+              "value": "br"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/javascript; charset=UTF-8"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:51 GMT"
+            },
+            {
+              "name": "ETag",
+              "value": "W/\"23a0b-19fed9cdc20\""
+            },
+            {
+              "name": "Feature-Policy",
+              "value": "payment 'self'"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "Last-Modified",
+              "value": "Mon, 10 Aug 2026 21:38:28 GMT"
+            },
+            {
+              "name": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "name": "Vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "name": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "name": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "X-Recruiting",
+              "value": "/#/jobs"
+            }
+          ],
+          "content": {
+            "size": 145931,
+            "mimeType": "application/javascript; charset=UTF-8",
+            "compression": 106258
+          },
+          "headersSize": 509,
+          "bodySize": 39673,
+          "redirectURL": "",
+          "_transferSize": 40182
+        },
+        "cache": {},
+        "timings": {
+          "dns": -1,
+          "connect": -1,
+          "ssl": -1,
+          "send": 0,
+          "wait": 17.849,
+          "receive": 5.216
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 2976.097,
+        "_resourceType": "script",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:51.556Z",
+        "time": 45.967,
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=QB4eiNU",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [
+            {
+              "name": "EIO",
+              "value": "4"
+            },
+            {
+              "name": "transport",
+              "value": "polling"
+            },
+            {
+              "name": "t",
+              "value": "QB4eiNU"
+            }
+          ],
+          "headersSize": 598,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "http://localhost:4200"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Length",
+              "value": "96"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/plain; charset=UTF-8"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:51 GMT"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "Vary",
+              "value": "Origin"
+            }
+          ],
+          "content": {
+            "size": 96,
+            "mimeType": "text/plain; charset=UTF-8",
+            "compression": 0
+          },
+          "headersSize": 230,
+          "bodySize": 96,
+          "redirectURL": "",
+          "_transferSize": 326
+        },
+        "cache": {},
+        "timings": {
+          "dns": -1,
+          "connect": -1,
+          "ssl": -1,
+          "send": 0,
+          "wait": 38.141,
+          "receive": 7.826
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 3665.566,
+        "_resourceType": "xhr",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:51.573Z",
+        "time": 110.606,
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:3000/assets/i18n/en.json",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "application/json, text/plain, */*"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [],
+          "headersSize": 637,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Accept-Ranges",
+              "value": "bytes"
+            },
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "public, max-age=0"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Encoding",
+              "value": "br"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json; charset=UTF-8"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:51 GMT"
+            },
+            {
+              "name": "ETag",
+              "value": "W/\"8a89-19fed9accc8\""
+            },
+            {
+              "name": "Feature-Policy",
+              "value": "payment 'self'"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "Last-Modified",
+              "value": "Mon, 10 Aug 2026 21:36:13 GMT"
+            },
+            {
+              "name": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "name": "Vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "name": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "name": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "X-Recruiting",
+              "value": "/#/jobs"
+            }
+          ],
+          "content": {
+            "size": 35465,
+            "mimeType": "application/json; charset=UTF-8",
+            "compression": 22415
+          },
+          "headersSize": 502,
+          "bodySize": 13050,
+          "redirectURL": "",
+          "_transferSize": 13552
+        },
+        "cache": {},
+        "timings": {
+          "dns": -1,
+          "connect": -1,
+          "ssl": -1,
+          "send": 0,
+          "wait": 106.969,
+          "receive": 3.637
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 3667.274,
+        "_resourceType": "fetch",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:51.698Z",
+        "time": 57.806999999999995,
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:3000/rest/admin/application-version",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "application/json, text/plain, */*"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [],
+          "headersSize": 648,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Length",
+              "value": "20"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:51 GMT"
+            },
+            {
+              "name": "ETag",
+              "value": "W/\"14-WIzt+vltMCkrD66vnlxB3t+rP34\""
+            },
+            {
+              "name": "Feature-Policy",
+              "value": "payment 'self'"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "Vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "name": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "name": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "X-Recruiting",
+              "value": "/#/jobs"
+            }
+          ],
+          "content": {
+            "size": 20,
+            "mimeType": "application/json; charset=utf-8",
+            "compression": 0
+          },
+          "headersSize": 384,
+          "bodySize": 20,
+          "redirectURL": "",
+          "_transferSize": 404
+        },
+        "cache": {},
+        "timings": {
+          "dns": -1,
+          "connect": -1,
+          "ssl": -1,
+          "send": 0,
+          "wait": 53.513,
+          "receive": 4.294
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 3668.127,
+        "_resourceType": "fetch",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:51.698Z",
+        "time": 135.66699999999997,
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:3000/rest/admin/application-configuration",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "application/json, text/plain, */*"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [],
+          "headersSize": 654,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Encoding",
+              "value": "br"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:51 GMT"
+            },
+            {
+              "name": "ETag",
+              "value": "W/\"5c19-KAzWjzBr3ZdE6m+xf9FCn8I0LPU\""
+            },
+            {
+              "name": "Feature-Policy",
+              "value": "payment 'self'"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "name": "Vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "name": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "name": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "X-Recruiting",
+              "value": "/#/jobs"
+            }
+          ],
+          "content": {
+            "size": 23577,
+            "mimeType": "application/json; charset=utf-8",
+            "compression": 14461
+          },
+          "headersSize": 416,
+          "bodySize": 9116,
+          "redirectURL": "",
+          "_transferSize": 9532
+        },
+        "cache": {},
+        "timings": {
+          "dns": -1,
+          "connect": -1,
+          "ssl": -1,
+          "send": 0,
+          "wait": 130.003,
+          "receive": 5.664
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 3669.219,
+        "_resourceType": "fetch",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:51.703Z",
+        "time": 1293.521,
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:3000/api/Challenges/?name=Score%20Board",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "application/json, text/plain, */*"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [
+            {
+              "name": "name",
+              "value": "Score Board"
+            }
+          ],
+          "headersSize": 633,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Length",
+              "value": "476"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:52 GMT"
+            },
+            {
+              "name": "ETag",
+              "value": "W/\"1dc-3f9dOdlw2Cqy4t7d6p5oNdnWafw\""
+            },
+            {
+              "name": "Feature-Policy",
+              "value": "payment 'self'"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "Vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "name": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "name": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "X-Recruiting",
+              "value": "/#/jobs"
+            }
+          ],
+          "content": {
+            "size": 476,
+            "mimeType": "application/json; charset=utf-8",
+            "compression": 0
+          },
+          "headersSize": 386,
+          "bodySize": 476,
+          "redirectURL": "",
+          "_transferSize": 862
+        },
+        "cache": {},
+        "timings": {
+          "dns": -1,
+          "connect": -1,
+          "ssl": -1,
+          "send": 0,
+          "wait": 1286.599,
+          "receive": 6.922
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 3669.359,
+        "_resourceType": "fetch",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:51.704Z",
+        "time": 656.458,
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:3000/rest/languages",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "application/json, text/plain, */*"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [],
+          "headersSize": 632,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Encoding",
+              "value": "br"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:52 GMT"
+            },
+            {
+              "name": "ETag",
+              "value": "W/\"1077-aMCD2CMkxjMItZvR03m1h3lq6U0\""
+            },
+            {
+              "name": "Feature-Policy",
+              "value": "payment 'self'"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "name": "Vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "name": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "name": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "X-Recruiting",
+              "value": "/#/jobs"
+            }
+          ],
+          "content": {
+            "size": 4215,
+            "mimeType": "application/json; charset=utf-8",
+            "compression": 3136
+          },
+          "headersSize": 416,
+          "bodySize": 1079,
+          "redirectURL": "",
+          "_transferSize": 1495
+        },
+        "cache": {},
+        "timings": {
+          "dns": -1,
+          "connect": -1,
+          "ssl": -1,
+          "send": 0,
+          "wait": 651.788,
+          "receive": 4.67
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 3676.063,
+        "_resourceType": "fetch",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:51.712Z",
+        "time": 153.326,
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:3000/rest/admin/application-version",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "application/json, text/plain, */*"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "If-None-Match",
+              "value": "W/\"14-WIzt+vltMCkrD66vnlxB3t+rP34\""
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [],
+          "headersSize": 699,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:51 GMT"
+            },
+            {
+              "name": "ETag",
+              "value": "W/\"14-WIzt+vltMCkrD66vnlxB3t+rP34\""
+            },
+            {
+              "name": "Feature-Policy",
+              "value": "payment 'self'"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "name": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "X-Recruiting",
+              "value": "/#/jobs"
+            }
+          ],
+          "content": {
+            "size": 20,
+            "mimeType": "application/json; charset=utf-8",
+            "compression": 20
+          },
+          "headersSize": 304,
+          "bodySize": 0,
+          "redirectURL": "",
+          "_transferSize": 304
+        },
+        "cache": {},
+        "timings": {
+          "dns": -1,
+          "connect": -1,
+          "ssl": -1,
+          "send": 0,
+          "wait": 142.236,
+          "receive": 11.09
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 3676.294,
+        "_resourceType": "fetch",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:51.712Z",
+        "time": 167.652,
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:3000/rest/admin/application-configuration",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "application/json, text/plain, */*"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "If-None-Match",
+              "value": "W/\"5c19-KAzWjzBr3ZdE6m+xf9FCn8I0LPU\""
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [],
+          "headersSize": 707,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:51 GMT"
+            },
+            {
+              "name": "ETag",
+              "value": "W/\"5c19-KAzWjzBr3ZdE6m+xf9FCn8I0LPU\""
+            },
+            {
+              "name": "Feature-Policy",
+              "value": "payment 'self'"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "name": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "X-Recruiting",
+              "value": "/#/jobs"
+            }
+          ],
+          "content": {
+            "size": 23577,
+            "mimeType": "application/json; charset=utf-8",
+            "compression": 23577
+          },
+          "headersSize": 306,
+          "bodySize": 0,
+          "redirectURL": "",
+          "_transferSize": 306
+        },
+        "cache": {},
+        "timings": {
+          "dns": -1,
+          "connect": -1,
+          "ssl": -1,
+          "send": 0,
+          "wait": 156.643,
+          "receive": 11.009
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 3678.065,
+        "_resourceType": "fetch",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:51.713Z",
+        "time": 174.066,
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:3000/api/Challenges/?name=Score%20Board",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "application/json, text/plain, */*"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "If-None-Match",
+              "value": "W/\"1dc-3f9dOdlw2Cqy4t7d6p5oNdnWafw\""
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [
+            {
+              "name": "name",
+              "value": "Score Board"
+            }
+          ],
+          "headersSize": 685,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:53 GMT"
+            },
+            {
+              "name": "ETag",
+              "value": "W/\"1dc-3f9dOdlw2Cqy4t7d6p5oNdnWafw\""
+            },
+            {
+              "name": "Feature-Policy",
+              "value": "payment 'self'"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "name": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "X-Recruiting",
+              "value": "/#/jobs"
+            }
+          ],
+          "content": {
+            "size": 476,
+            "mimeType": "application/json; charset=utf-8",
+            "compression": 476
+          },
+          "headersSize": 305,
+          "bodySize": 0,
+          "redirectURL": "",
+          "_transferSize": 305
+        },
+        "cache": {},
+        "timings": {
+          "dns": -1,
+          "connect": -1,
+          "ssl": -1,
+          "send": 0,
+          "wait": 163.679,
+          "receive": 10.387
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 3678.605,
+        "_resourceType": "fetch",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:51.713Z",
+        "time": 90.53800000000001,
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:3000/rest/admin/application-configuration",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "application/json, text/plain, */*"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "If-None-Match",
+              "value": "W/\"5c19-KAzWjzBr3ZdE6m+xf9FCn8I0LPU\""
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [],
+          "headersSize": 707,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:52 GMT"
+            },
+            {
+              "name": "ETag",
+              "value": "W/\"5c19-KAzWjzBr3ZdE6m+xf9FCn8I0LPU\""
+            },
+            {
+              "name": "Feature-Policy",
+              "value": "payment 'self'"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "name": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "X-Recruiting",
+              "value": "/#/jobs"
+            }
+          ],
+          "content": {
+            "size": 23577,
+            "mimeType": "application/json; charset=utf-8",
+            "compression": 23577
+          },
+          "headersSize": 306,
+          "bodySize": 0,
+          "redirectURL": "",
+          "_transferSize": 306
+        },
+        "cache": {},
+        "timings": {
+          "dns": -1,
+          "connect": -1,
+          "ssl": -1,
+          "send": 0,
+          "wait": 80.558,
+          "receive": 9.98
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 3681.091,
+        "_resourceType": "fetch",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:51.714Z",
+        "time": 77.859,
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:3000/rest/admin/application-configuration",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "application/json, text/plain, */*"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "If-None-Match",
+              "value": "W/\"5c19-KAzWjzBr3ZdE6m+xf9FCn8I0LPU\""
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [],
+          "headersSize": 707,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:52 GMT"
+            },
+            {
+              "name": "ETag",
+              "value": "W/\"5c19-KAzWjzBr3ZdE6m+xf9FCn8I0LPU\""
+            },
+            {
+              "name": "Feature-Policy",
+              "value": "payment 'self'"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "name": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "X-Recruiting",
+              "value": "/#/jobs"
+            }
+          ],
+          "content": {
+            "size": 23577,
+            "mimeType": "application/json; charset=utf-8",
+            "compression": 23577
+          },
+          "headersSize": 306,
+          "bodySize": 0,
+          "redirectURL": "",
+          "_transferSize": 306
+        },
+        "cache": {},
+        "timings": {
+          "dns": -1,
+          "connect": -1,
+          "ssl": -1,
+          "send": 0,
+          "wait": 67.859,
+          "receive": 10
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 3683.032,
+        "_resourceType": "fetch",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:51.800Z",
+        "time": 39.279,
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:3000/rest/admin/application-configuration",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "application/json, text/plain, */*"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "If-None-Match",
+              "value": "W/\"5c19-KAzWjzBr3ZdE6m+xf9FCn8I0LPU\""
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [],
+          "headersSize": 707,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:52 GMT"
+            },
+            {
+              "name": "ETag",
+              "value": "W/\"5c19-KAzWjzBr3ZdE6m+xf9FCn8I0LPU\""
+            },
+            {
+              "name": "Feature-Policy",
+              "value": "payment 'self'"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "name": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "X-Recruiting",
+              "value": "/#/jobs"
+            }
+          ],
+          "content": {
+            "size": 23577,
+            "mimeType": "application/json; charset=utf-8",
+            "compression": 23577
+          },
+          "headersSize": 306,
+          "bodySize": 0,
+          "redirectURL": "",
+          "_transferSize": 306
+        },
+        "cache": {},
+        "timings": {
+          "dns": -1,
+          "connect": -1,
+          "ssl": -1,
+          "send": 0,
+          "wait": 37.621,
+          "receive": 1.658
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 3684.988,
+        "_resourceType": "fetch",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:51.813Z",
+        "time": 256.87899999999996,
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:3000/assets/public/images/JuiceShop_Logo.png",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "image/jxl,image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "image"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "no-cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [],
+          "headersSize": 701,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Accept-Ranges",
+              "value": "bytes"
+            },
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "public, max-age=0"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Length",
+              "value": "28641"
+            },
+            {
+              "name": "Content-Type",
+              "value": "image/png"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:52 GMT"
+            },
+            {
+              "name": "ETag",
+              "value": "W/\"6fe1-19fed9accc8\""
+            },
+            {
+              "name": "Feature-Policy",
+              "value": "payment 'self'"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "Last-Modified",
+              "value": "Mon, 10 Aug 2026 21:36:13 GMT"
+            },
+            {
+              "name": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "name": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "X-Recruiting",
+              "value": "/#/jobs"
+            }
+          ],
+          "content": {
+            "size": 28641,
+            "mimeType": "image/png",
+            "compression": 0
+          },
+          "headersSize": 430,
+          "bodySize": 28641,
+          "redirectURL": "",
+          "_transferSize": 29071
+        },
+        "cache": {},
+        "timings": {
+          "dns": -1,
+          "connect": -1,
+          "ssl": -1,
+          "send": 0,
+          "wait": 207.259,
+          "receive": 49.62
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 3685.262,
+        "_resourceType": "image",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:51.836Z",
+        "time": 325.59499999999997,
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:3000/media/material-icons-LEZCGFVT.woff2",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "Origin",
+              "value": "http://localhost:3000"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/styles.css"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "font"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [],
+          "headersSize": 663,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Accept-Ranges",
+              "value": "bytes"
+            },
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "public, max-age=0"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Length",
+              "value": "128352"
+            },
+            {
+              "name": "Content-Type",
+              "value": "font/woff2"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:52 GMT"
+            },
+            {
+              "name": "ETag",
+              "value": "W/\"1f560-19fed9cdc20\""
+            },
+            {
+              "name": "Feature-Policy",
+              "value": "payment 'self'"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "Last-Modified",
+              "value": "Mon, 10 Aug 2026 21:38:28 GMT"
+            },
+            {
+              "name": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "name": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "X-Recruiting",
+              "value": "/#/jobs"
+            }
+          ],
+          "content": {
+            "size": 128352,
+            "mimeType": "font/woff2",
+            "compression": 0
+          },
+          "headersSize": 433,
+          "bodySize": 128352,
+          "redirectURL": "",
+          "_transferSize": 128785
+        },
+        "cache": {},
+        "timings": {
+          "dns": 0.009,
+          "connect": 0.177,
+          "ssl": 1.276,
+          "send": 0,
+          "wait": 281.191,
+          "receive": 42.942
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 3692.368,
+        "_resourceType": "font",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:52.018Z",
+        "time": 56.389,
+        "request": {
+          "method": "POST",
+          "url": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=QB4eiUi&sid=_XEdD4KG5Vw6byVPAAAC",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Length",
+              "value": "2"
+            },
+            {
+              "name": "Content-type",
+              "value": "text/plain;charset=UTF-8"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "Origin",
+              "value": "http://localhost:3000"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [
+            {
+              "name": "EIO",
+              "value": "4"
+            },
+            {
+              "name": "transport",
+              "value": "polling"
+            },
+            {
+              "name": "t",
+              "value": "QB4eiUi"
+            },
+            {
+              "name": "sid",
+              "value": "_XEdD4KG5Vw6byVPAAAC"
+            }
+          ],
+          "headersSize": 689,
+          "bodySize": 2,
+          "postData": {
+            "mimeType": "text/plain;charset=UTF-8",
+            "text": "",
+            "params": []
+          }
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "http://localhost:4200"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Length",
+              "value": "2"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:52 GMT"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "Vary",
+              "value": "Origin"
+            }
+          ],
+          "content": {
+            "size": 2,
+            "mimeType": "text/html",
+            "compression": 0
+          },
+          "headersSize": 213,
+          "bodySize": 2,
+          "redirectURL": "",
+          "_transferSize": 215
+        },
+        "cache": {},
+        "timings": {
+          "dns": -1,
+          "connect": -1,
+          "ssl": -1,
+          "send": 0,
+          "wait": 49.984,
+          "receive": 6.405
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 3887.567,
+        "_resourceType": "xhr",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:52.026Z",
+        "time": 48.614999999999995,
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=QB4eiUw&sid=_XEdD4KG5Vw6byVPAAAC",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [
+            {
+              "name": "EIO",
+              "value": "4"
+            },
+            {
+              "name": "transport",
+              "value": "polling"
+            },
+            {
+              "name": "t",
+              "value": "QB4eiUw"
+            },
+            {
+              "name": "sid",
+              "value": "_XEdD4KG5Vw6byVPAAAC"
+            }
+          ],
+          "headersSize": 598,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "http://localhost:4200"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Length",
+              "value": "617"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/plain; charset=UTF-8"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:52 GMT"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "Vary",
+              "value": "Origin"
+            }
+          ],
+          "content": {
+            "size": 617,
+            "mimeType": "text/plain; charset=UTF-8",
+            "compression": 0
+          },
+          "headersSize": 231,
+          "bodySize": 617,
+          "redirectURL": "",
+          "_transferSize": 848
+        },
+        "cache": {},
+        "timings": {
+          "dns": -1,
+          "connect": -1,
+          "ssl": -1,
+          "send": 0,
+          "wait": 32.745,
+          "receive": 15.87
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 3894.313,
+        "_resourceType": "xhr",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:52.062Z",
+        "time": 166.990966796875,
+        "request": {
+          "method": "GET",
+          "url": "ws://localhost:3000/socket.io/?EIO=4&transport=websocket&sid=_XEdD4KG5Vw6byVPAAAC",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Upgrade",
+              "value": "websocket"
+            },
+            {
+              "name": "Origin",
+              "value": "http://localhost:3000"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "no-cache"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Pragma",
+              "value": "no-cache"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Connection",
+              "value": "Upgrade"
+            },
+            {
+              "name": "Sec-WebSocket-Key",
+              "value": "t8VUeqcYwRsmkMvczDZPyA=="
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "Sec-WebSocket-Version",
+              "value": "13"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "Sec-WebSocket-Extensions",
+              "value": "permessage-deflate; client_max_window_bits"
+            }
+          ],
+          "queryString": [
+            {
+              "name": "EIO",
+              "value": "4"
+            },
+            {
+              "name": "transport",
+              "value": "websocket"
+            },
+            {
+              "name": "sid",
+              "value": "_XEdD4KG5Vw6byVPAAAC"
+            }
+          ],
+          "headersSize": 580,
+          "bodySize": -1
+        },
+        "response": {
+          "status": 101,
+          "statusText": "Switching Protocols",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Upgrade",
+              "value": "websocket"
+            },
+            {
+              "name": "Sec-WebSocket-Accept",
+              "value": "XbkvgzJq+mcIiSCmNLb1GJn8GG0="
+            },
+            {
+              "name": "Connection",
+              "value": "Upgrade"
+            }
+          ],
+          "content": {
+            "size": -1,
+            "mimeType": "x-unknown"
+          },
+          "headersSize": 129,
+          "bodySize": -1,
+          "redirectURL": "",
+          "_transferSize": 141
+        },
+        "cache": {},
+        "timings": {
+          "send": -1,
+          "wait": -1,
+          "receive": -1
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 3919.908,
+        "_resourceType": "websocket"
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:52.136Z",
+        "time": 52.903999999999996,
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:3000/rest/continue-code",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "application/json, text/plain, */*"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [],
+          "headersSize": 636,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Length",
+              "value": "79"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/json; charset=utf-8"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:52 GMT"
+            },
+            {
+              "name": "ETag",
+              "value": "W/\"4f-uW+gVZcmMECwZWcaXaHo1kuhvio\""
+            },
+            {
+              "name": "Feature-Policy",
+              "value": "payment 'self'"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "Vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "name": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "name": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "X-Recruiting",
+              "value": "/#/jobs"
+            }
+          ],
+          "content": {
+            "size": 79,
+            "mimeType": "application/json; charset=utf-8",
+            "compression": 0
+          },
+          "headersSize": 384,
+          "bodySize": 79,
+          "redirectURL": "",
+          "_transferSize": 463
+        },
+        "cache": {},
+        "timings": {
+          "dns": -1,
+          "connect": -1,
+          "ssl": -1,
+          "send": 0,
+          "wait": 47.485,
+          "receive": 5.419
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 4007.909,
+        "_resourceType": "fetch",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:52.137Z",
+        "time": 139.513,
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:3000/confetti-DoPrSMNP.js",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "Origin",
+              "value": "http://localhost:3000"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/main.js"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "script"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [],
+          "headersSize": 647,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Accept-Ranges",
+              "value": "bytes"
+            },
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "public, max-age=0"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Encoding",
+              "value": "br"
+            },
+            {
+              "name": "Content-Type",
+              "value": "application/javascript; charset=UTF-8"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:52 GMT"
+            },
+            {
+              "name": "ETag",
+              "value": "W/\"2bce-19fed9cdc20\""
+            },
+            {
+              "name": "Feature-Policy",
+              "value": "payment 'self'"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "Last-Modified",
+              "value": "Mon, 10 Aug 2026 21:38:28 GMT"
+            },
+            {
+              "name": "Transfer-Encoding",
+              "value": "chunked"
+            },
+            {
+              "name": "Vary",
+              "value": "Accept-Encoding"
+            },
+            {
+              "name": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "name": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "X-Recruiting",
+              "value": "/#/jobs"
+            }
+          ],
+          "content": {
+            "size": 11214,
+            "mimeType": "application/javascript; charset=UTF-8",
+            "compression": 6602
+          },
+          "headersSize": 508,
+          "bodySize": 4612,
+          "redirectURL": "",
+          "_transferSize": 5120
+        },
+        "cache": {},
+        "timings": {
+          "dns": -1,
+          "connect": -1,
+          "ssl": -1,
+          "send": 0,
+          "wait": 137.594,
+          "receive": 1.919
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 4008.003,
+        "_resourceType": "script",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:52.139Z",
+        "time": 15.165000000000001,
+        "request": {
+          "method": "POST",
+          "url": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=QB4eiWh&sid=_XEdD4KG5Vw6byVPAAAC",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Length",
+              "value": "70"
+            },
+            {
+              "name": "Content-type",
+              "value": "text/plain;charset=UTF-8"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "Origin",
+              "value": "http://localhost:3000"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [
+            {
+              "name": "EIO",
+              "value": "4"
+            },
+            {
+              "name": "transport",
+              "value": "polling"
+            },
+            {
+              "name": "t",
+              "value": "QB4eiWh"
+            },
+            {
+              "name": "sid",
+              "value": "_XEdD4KG5Vw6byVPAAAC"
+            }
+          ],
+          "headersSize": 690,
+          "bodySize": 70,
+          "postData": {
+            "mimeType": "text/plain;charset=UTF-8",
+            "text": "",
+            "params": []
+          }
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "http://localhost:4200"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Length",
+              "value": "2"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:52 GMT"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "Vary",
+              "value": "Origin"
+            }
+          ],
+          "content": {
+            "size": 2,
+            "mimeType": "text/html",
+            "compression": 0
+          },
+          "headersSize": 213,
+          "bodySize": 2,
+          "redirectURL": "",
+          "_transferSize": 215
+        },
+        "cache": {},
+        "timings": {
+          "dns": -1,
+          "connect": -1,
+          "ssl": -1,
+          "send": 0,
+          "wait": 12.601,
+          "receive": 2.564
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 4008.105,
+        "_resourceType": "xhr",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:52.141Z",
+        "time": 59.479,
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:3000/rest/continue-code",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "application/json, text/plain, */*"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "If-None-Match",
+              "value": "W/\"4f-uW+gVZcmMECwZWcaXaHo1kuhvio\""
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [],
+          "headersSize": 687,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "*"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:52 GMT"
+            },
+            {
+              "name": "ETag",
+              "value": "W/\"4f-uW+gVZcmMECwZWcaXaHo1kuhvio\""
+            },
+            {
+              "name": "Feature-Policy",
+              "value": "payment 'self'"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "X-Content-Type-Options",
+              "value": "nosniff"
+            },
+            {
+              "name": "X-Frame-Options",
+              "value": "SAMEORIGIN"
+            },
+            {
+              "name": "X-Recruiting",
+              "value": "/#/jobs"
+            }
+          ],
+          "content": {
+            "size": 79,
+            "mimeType": "application/json; charset=utf-8",
+            "compression": 79
+          },
+          "headersSize": 304,
+          "bodySize": 0,
+          "redirectURL": "",
+          "_transferSize": 304
+        },
+        "cache": {},
+        "timings": {
+          "dns": -1,
+          "connect": -1,
+          "ssl": -1,
+          "send": 0,
+          "wait": 57.986,
+          "receive": 1.493
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 4008.272,
+        "_resourceType": "fetch",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:52.142Z",
+        "time": 205.065,
+        "request": {
+          "method": "GET",
+          "url": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=QB4eiWk&sid=_XEdD4KG5Vw6byVPAAAC",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [
+            {
+              "name": "EIO",
+              "value": "4"
+            },
+            {
+              "name": "transport",
+              "value": "polling"
+            },
+            {
+              "name": "t",
+              "value": "QB4eiWk"
+            },
+            {
+              "name": "sid",
+              "value": "_XEdD4KG5Vw6byVPAAAC"
+            }
+          ],
+          "headersSize": 598,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "http://localhost:4200"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Length",
+              "value": "1"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/plain; charset=UTF-8"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:52 GMT"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "Vary",
+              "value": "Origin"
+            }
+          ],
+          "content": {
+            "size": 1,
+            "mimeType": "text/plain; charset=UTF-8",
+            "compression": 0
+          },
+          "headersSize": 229,
+          "bodySize": 1,
+          "redirectURL": "",
+          "_transferSize": 230
+        },
+        "cache": {},
+        "timings": {
+          "dns": -1,
+          "connect": -1,
+          "ssl": -1,
+          "send": 0,
+          "wait": 203.373,
+          "receive": 1.692
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 4008.333,
+        "_resourceType": "xhr",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      },
+      {
+        "pageref": "page@b9295e5469c0cb6f2905bca386ccca87",
+        "startedDateTime": "2026-12-30T01:48:52.241Z",
+        "time": 35.278999999999996,
+        "request": {
+          "method": "POST",
+          "url": "http://localhost:3000/socket.io/?EIO=4&transport=polling&t=QB4eiYH&sid=_XEdD4KG5Vw6byVPAAAC",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [
+            {
+              "name": "welcomebanner_status",
+              "value": "***"
+            },
+            {
+              "name": "cookieconsent_status",
+              "value": "***"
+            },
+            {
+              "name": "language",
+              "value": "***"
+            }
+          ],
+          "headers": [
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Encoding",
+              "value": "gzip, deflate, br, zstd"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "en-US"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Length",
+              "value": "70"
+            },
+            {
+              "name": "Content-type",
+              "value": "text/plain;charset=UTF-8"
+            },
+            {
+              "name": "Cookie",
+              "value": "***"
+            },
+            {
+              "name": "Host",
+              "value": "localhost:3000"
+            },
+            {
+              "name": "Origin",
+              "value": "http://localhost:3000"
+            },
+            {
+              "name": "Referer",
+              "value": "http://localhost:3000/"
+            },
+            {
+              "name": "Sec-Fetch-Dest",
+              "value": "empty"
+            },
+            {
+              "name": "Sec-Fetch-Mode",
+              "value": "cors"
+            },
+            {
+              "name": "Sec-Fetch-Site",
+              "value": "same-origin"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.8154.6 Safari/537.36"
+            },
+            {
+              "name": "sec-ch-ua",
+              "value": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\""
+            },
+            {
+              "name": "sec-ch-ua-mobile",
+              "value": "?0"
+            },
+            {
+              "name": "sec-ch-ua-platform",
+              "value": "\"Windows\""
+            }
+          ],
+          "queryString": [
+            {
+              "name": "EIO",
+              "value": "4"
+            },
+            {
+              "name": "transport",
+              "value": "polling"
+            },
+            {
+              "name": "t",
+              "value": "QB4eiYH"
+            },
+            {
+              "name": "sid",
+              "value": "_XEdD4KG5Vw6byVPAAAC"
+            }
+          ],
+          "headersSize": 690,
+          "bodySize": 70,
+          "postData": {
+            "mimeType": "text/plain;charset=UTF-8",
+            "text": "",
+            "params": []
+          }
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/1.1",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Access-Control-Allow-Origin",
+              "value": "http://localhost:4200"
+            },
+            {
+              "name": "Connection",
+              "value": "keep-alive"
+            },
+            {
+              "name": "Content-Length",
+              "value": "2"
+            },
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Date",
+              "value": "Wed, 30 Dec 2026 01:48:52 GMT"
+            },
+            {
+              "name": "Keep-Alive",
+              "value": "timeout=5"
+            },
+            {
+              "name": "Vary",
+              "value": "Origin"
+            }
+          ],
+          "content": {
+            "size": 2,
+            "mimeType": "text/html",
+            "compression": 0
+          },
+          "headersSize": 213,
+          "bodySize": 2,
+          "redirectURL": "",
+          "_transferSize": 215
+        },
+        "cache": {},
+        "timings": {
+          "dns": -1,
+          "connect": -1,
+          "ssl": -1,
+          "send": 0,
+          "wait": 24.249,
+          "receive": 11.03
+        },
+        "_frameref": "frame@87a02440c8a630c2a3019f24fd59fe78",
+        "_monotonicTime": 4113.346,
+        "_resourceType": "xhr",
+        "serverIPAddress": "127.0.0.1",
+        "_serverPort": 3000,
+        "_securityDetails": {}
+      }
+    ]
+  }
+}
