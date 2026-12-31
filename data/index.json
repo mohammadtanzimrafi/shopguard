@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T02:04:05.582Z",
+  "generatedAt": "2026-12-31T01:48:16.723Z",
   "thresholds": {
     "functional": {
       "maxFailed": 0,
@@ -23,6 +23,40 @@
   },
   "targets": {
     "juice-shop": [
+      {
+        "runId": "20261231-013243-nightly-23",
+        "createdAt": "2026-12-31T01:47:44.391Z",
+        "profile": "nightly",
+        "targetVersion": "20.2.0",
+        "commit": "969455b0526f13c3426febea82c06b03c6ae99e1",
+        "branch": "main",
+        "status": "fail",
+        "areas": {
+          "functional": "pass",
+          "a11y": "pass",
+          "visual": "fail",
+          "performance": "pass",
+          "security": "not-measured"
+        },
+        "metrics": {
+          "passRate": 1,
+          "flakyRate": 0,
+          "failed": 0,
+          "newA11yViolations": 0,
+          "visualDiffs": 12,
+          "searchP95Ms": 6,
+          "errorRate": 0,
+          "worstLcpMs": 1491,
+          "durationSec": 125,
+          "retries": 0
+        },
+        "links": {
+          "allure": "https://mohammadtanzimrafi.github.io/shopguard/allure/juice-shop/",
+          "run": "https://github.com/mohammadtanzimrafi/shopguard/actions/runs/52879371046",
+          "dashboard": "https://mohammadtanzimrafi.github.io/shopguard/"
+        },
+        "file": "data/runs/juice-shop/20261231-013243-nightly-23.json"
+      },
       {
         "runId": "20261230-014741-nightly-22",
         "createdAt": "2026-12-30T02:03:07.134Z",
