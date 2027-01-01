@@ -1,1 +1,0 @@
-[shopguard] worker 11 customer: sg+20261231-013243-nightly-23-w11-1@shopguard.test
